@@ -1,0 +1,43 @@
+{
+  "name": "proven-tools-africa",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reference Rescue, Hooked Letters, Citation Alert and fix-it notes for Hausa, Igbo and Yoruba Wikipedia.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "test": "node --test \"src/**/*.test.js\" \"scripts/**/*.test.js\" && python3 -m unittest discover -s src/hooked-letters/generator -p 'test_*.py'",
+    "lint": "eslint .",
+    "check-es2019": "node scripts/check-es2019.js",
+    "build-wiki": "node scripts/build-wiki.js",
+    "validate-json": "node scripts/validate-json.js",
+    "health-check": "node scripts/health-check.js",
+    "storybook": "storybook dev -p 6007",
+    "build-storybook": "storybook build",
+    "check": "pnpm test && pnpm lint && pnpm build-wiki && pnpm check-es2019 && pnpm validate-json",
+    "recorder": "node scripts/serve-recorder.js"
+  },
+  "packageManager": "pnpm@10.24.0",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  },
+  "devDependencies": {
+    "@storybook/addon-a11y": "^11.0.7",
+    "@storybook/addon-docs": "^11.0.7",
+    "@storybook/html-vite": "^11.0.7",
+    "@wikimedia/codex": "^2.9.0",
+    "@wikimedia/codex-design-tokens": "^2.9.0",
+    "ajv": "^8.20.0",
+    "eslint": "^9.39.5",
+    "eslint-config-wikimedia": "^0.33.1",
+    "espree": "^11.2.0",
+    "jsdom": "^31.3.0",
+    "remark-gfm": "4.0.1",
+    "storybook": "^11.0.7",
+    "vite": "^8.4.4"
+  }
+}

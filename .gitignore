@@ -1,0 +1,7 @@
+node_modules
+storybook-static
+data/dumps
+*.log
+.env*
+site/video/voice/
+__pycache__/
