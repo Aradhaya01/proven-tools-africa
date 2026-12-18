@@ -1,0 +1,17 @@
+{
+	"en": {
+		"ptaf-close": "Close",
+		"ptaf-hl-button": "Check letters",
+		"ptaf-hl-failed": "Hooked Letters stopped because of an unexpected problem: $1. Nothing was changed.",
+		"ptaf-hl-goto": "Go to",
+		"ptaf-hl-hint": "Suggestions come from this wiki's hooked-letter word list. Names and words in other languages can be correct as they are: change only what is really wrong.",
+		"ptaf-hl-loading": "Checking…",
+		"ptaf-hl-name": "Hooked Letters",
+		"ptaf-hl-none": "No words from the list were found. Nothing was changed.",
+		"ptaf-hl-not-installed": "The hooked-letter word list isn't installed on this wiki yet, so there is nothing to check against.",
+		"ptaf-hl-replace": "Replace this one",
+		"ptaf-hl-row": "“$1” → “$2” ($3 {{PLURAL:$3|time|times}})",
+		"ptaf-hl-stale": "The text changed since the check. Click “Check letters” again.",
+		"ptaf-hl-title": "$1 {{PLURAL:$1|word|words}} may be missing a hooked letter."
+	}
+}

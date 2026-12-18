@@ -1,0 +1,3 @@
+== proven-tools ==
+* refrescue[ResourceLoader|package|dependencies=mediawiki.api,mediawiki.ForeignApi,mediawiki.util,jquery.textSelection,codex-styles|namespaces=0]|refrescue.js|refrescue-glue.js|refrescue-core.js|refrescue-ui.js|ptaf-i18n.js|ptaf-notice.js|ptaf-mask.js|refrescue-messages.json
+* citealert[ResourceLoader|package|dependencies=mediawiki.api,mediawiki.util,mediawiki.action.view.postEdit,codex-styles]|citealert.js|citealert-glue.js|citealert-core.js|citealert-ui.js|ptaf-i18n.js|ptaf-notice.js|citealert-messages.json|citealert-categories.json

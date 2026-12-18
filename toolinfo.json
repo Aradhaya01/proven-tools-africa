@@ -1,0 +1,38 @@
+[
+	{
+		"name": "proven-tools-reference-rescue",
+		"title": "Reference Rescue",
+		"description": "Copies lost reference text back into translated articles from the article they were translated from, in the source editor. Never saves.",
+		"url": "https://example.invalid/replace-with-gadget-documentation-page",
+		"keywords": [ "references", "content translation", "cite errors", "African languages" ],
+		"author": [ { "name": "Proven tools for African Wikipedias team" } ],
+		"tool_type": "gadget",
+		"license": "MIT",
+		"for_wikis": [ "ha.wikipedia.org", "yo.wikipedia.org" ],
+		"available_ui_languages": [ "en" ]
+	},
+	{
+		"name": "proven-tools-hooked-letters",
+		"title": "Hooked Letters",
+		"description": "Lists Hausa words typed without hooked letters in the source editor, and provides the Edit Check word list for the visual editor.",
+		"url": "https://example.invalid/replace-with-gadget-documentation-page",
+		"keywords": [ "spelling", "Hausa", "edit check" ],
+		"author": [ { "name": "Proven tools for African Wikipedias team" } ],
+		"tool_type": "gadget",
+		"license": "MIT",
+		"for_wikis": [ "ha.wikipedia.org" ],
+		"available_ui_languages": [ "en" ]
+	},
+	{
+		"name": "proven-tools-citation-alert",
+		"title": "Citation Alert",
+		"description": "Right after saving, tells the editor if their edit added a citation error, with a link to how to fix it.",
+		"url": "https://example.invalid/replace-with-gadget-documentation-page",
+		"keywords": [ "citations", "CS1", "newcomers" ],
+		"author": [ { "name": "Proven tools for African Wikipedias team" } ],
+		"tool_type": "gadget",
+		"license": "MIT",
+		"for_wikis": [ "ha.wikipedia.org", "ig.wikipedia.org", "yo.wikipedia.org" ],
+		"available_ui_languages": [ "en" ]
+	}
+]
