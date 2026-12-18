@@ -33,6 +33,13 @@ mw.loader.load( '/w/index.php?title=User:Essa237/refrescue.js&action=raw&ctype=t
 
 The same works with `citealert.js` and `hookedletters.js`. Step-by-step: [`docs/user-manual.md`](docs/user-manual.md). For interface admins: [`docs/admin-guide.md`](docs/admin-guide.md).
 
+## Try it online
+
+- Working prototype (every flow, in Storybook): https://vanessa082.github.io/proven-tools-africa/
+- Landing page: https://vanessa082.github.io/proven-tools-africa/site/index.html
+
+Both are rebuilt and published from `main` by `.github/workflows/pages.yml`.
+
 ## Phabricator
 
 All tasks carry the hackathon tag [#Wiki-Mentor-Africa](https://phabricator.wikimedia.org/tag/wiki-mentor-africa/).
@@ -66,14 +73,6 @@ git clone https://github.com/Vanessa082/proven-tools-africa.git
 ```bash
 cd proven-tools-africa
 ```
-
-Until the feature branches are merged, `main` holds only the project base. The full code is on the last branch of the stack:
-
-```bash
-git checkout docs/readme-and-site
-```
-
-The branches are stacked in this order: `feature/reference-rescue` → `feature/hooked-letters` → `feature/citation-alert` → `feature/wiki-build` → `feature/health-check` → `feature/storybook` → `docs/readme-and-site`. Each has a Phabricator task that is closed when it merges into `main`.
 
 ### 3. Install and check
 
