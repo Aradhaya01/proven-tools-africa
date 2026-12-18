@@ -1,0 +1,2 @@
+== proven-tools ==
+* citealert[ResourceLoader|package|dependencies=mediawiki.api,mediawiki.util,mediawiki.action.view.postEdit,codex-styles]|citealert.js|citealert-glue.js|citealert-core.js|citealert-ui.js|ptaf-i18n.js|ptaf-notice.js|citealert-messages.json|citealert-categories.json

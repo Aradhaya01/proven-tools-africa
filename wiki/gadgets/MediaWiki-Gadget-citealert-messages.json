@@ -1,0 +1,9 @@
+{
+	"en": {
+		"ptaf-ca-howto": "How to fix",
+		"ptaf-ca-intro": "Fixing {{PLURAL:$1|it|them}} now removes the red error text from the page:",
+		"ptaf-ca-name": "Citation Alert",
+		"ptaf-ca-title": "Your edit added {{PLURAL:$1|a citation error|$1 citation errors}}.",
+		"ptaf-close": "Close"
+	}
+}
