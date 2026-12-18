@@ -1,0 +1,24 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Guides" />
+
+# Guides
+
+The full texts live in the repository: `docs/user-manual.md` (editors) and `docs/admin-guide.md` (admins). The short version:
+
+## Try a tool on your own account (no admin needed)
+
+1. Run `pnpm build-wiki`. It writes `wiki/user-scripts/<tool>.bundle.js`.
+2. Copy the bundle into a page in your own user space, for example `User:<you>/refrescue.js`.
+3. Add one line to `User:<you>/common.js` (shown at the top of the bundle). Only you are affected.
+4. To remove it, delete that line.
+
+## Install as a gadget (interface admin)
+
+1. Run `pnpm build-wiki`. Create each `wiki/gadgets/MediaWiki-Gadget-<file>` as the page `MediaWiki:Gadget-<file>`.
+2. Add the matching line from `wiki/Gadgets-definition.txt` to `MediaWiki:Gadgets-definition`, and a description page `MediaWiki:Gadget-<name>`.
+3. Rollback: remove the line. The pages can stay.
+
+## Turn on the hooked-letter list in Edit Check (any admin on Hausa Wikipedia)
+
+Create `MediaWiki:Editcheck-config-textmatch-hausa-hooked.json` from `wiki/` **only after Hausa speakers have checked the word list** (`src/hooked-letters/data/REVIEW.md`).

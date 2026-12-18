@@ -1,0 +1,32 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Introduction" />
+
+# Proven tools for African Wikipedias
+
+**Three small tools, each copied from an idea that already works on big Wikipedias, rebuilt so they work on Hausa, Igbo and Yoruba Wikipedia, in their own language. Plus three ready-to-apply fixes for things that are broken today.**
+
+Built for the Wiki Mentor Africa Innov-a-thon 2026, answering needs in the African Technical Needs Survey.
+
+| Part | What it does | Survey need |
+| --- | --- | --- |
+| **A · Reference Rescue** | Puts back the text of references that Content Translation lost, copied from the article it was translated from | P6 references |
+| **B · Hooked Letters** | Lists Hausa words typed without hooked letters (alaka → alaƙa), in the source editor; the same list feeds Edit Check in the visual editor | P9 spelling, P2 small wikis not configured |
+| **C · Citation Alert** | Right after saving, tells the editor if their edit added a citation error, and how to fix it | P6 references, P2 language |
+| **D · Fix-it notes** | Three ready-to-apply fixes for broken site code on Hausa, Somali and Dagbani Wikipedia | P2 small wikis not configured |
+
+## How to read this Storybook
+
+- **Flows**: click through each tool on a simplified Wikipedia page. The screens are drawn by the **real gadget code** (the same files that go to the wiki), with stand-ins in place of the wiki.
+- **Components / All states**: every message each tool can show.
+- **User stories, Guides, Limits**: who it is for, how to use and install it, and what it does not do.
+
+## Rules every tool follows
+
+1. **Never saves for you.** Tools only fill the edit box or show a message; you check and publish.
+2. **In your language.** All text is in translatable message files (English now; Hausa, Igbo and Yoruba need speakers, never machine translation).
+3. **Fails safely.** If something goes wrong, you see a clear message and your text is left as it was.
+4. **Old browsers too.** The code uses only what MediaWiki accepts (ES2019), so it does not break silently.
+5. **Small and checkable.** No outside services, no tracking, no build step needed on the wiki.
+
+The Hooked Letters screens use the real generated **demo list** (top 20 of 114 pairs found in the Hausa Wikipedia dump). No Hausa speaker has reviewed it yet. Common words like "kasar" are deliberately not in it: the plain spelling is too common to flag safely.

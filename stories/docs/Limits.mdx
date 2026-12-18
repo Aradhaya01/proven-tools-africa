@@ -1,0 +1,20 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Limits" />
+
+# What these tools do not do (honest limits)
+
+| Limit | Why | What we do instead |
+| --- | --- | --- |
+| No interface text in Hausa, Igbo or Yoruba yet | Nobody on the team speaks them; machine translation is not allowed for interface text | English fallback; message files are ready for translatewiki-style translation by speakers |
+| Hooked-letter word list is not yet approved | Needs Hausa speakers to check each word | List is marked "needs review"; the tool says "not installed" until it exists |
+| Reference Rescue only works in the source editor | The visual editor keeps its own copy of the text | In the visual editor it shows a pointer to the source editor |
+| Edit Check does not run in the source editor | That is how Edit Check is built | Hooked Letters panel covers the source editor |
+| Citation Alert does not help people who left | It runs right after saving only | A bot notice (drafts in `docs/community-posts/`) is the second track, needing community approval |
+| Igbo Wikipedia already has a bot fixing reference errors | IgboRefBot | Reference Rescue targets Hausa and Yoruba first |
+| Poor connectivity (survey P1) | Out of scope | Tools are small and make few API calls |
+| Not tested on a live wiki yet | We never log in or edit for the user | The admin guide has a step-by-step manual check on your own account |
+
+## Not the same as SourceWiki
+
+SourceWiki (another tool in this hackathon, sourcewiki.toolforge.org) is a separate website where communities decide whether a source is reliable, country by country. Reference Rescue answers a different question: where did this reference's text go when the article was translated? It works inside the wiki's editor and copies the text from the English article. The two can work together: a restored reference can then be checked in SourceWiki.
