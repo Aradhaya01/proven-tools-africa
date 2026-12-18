@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Proven tools for African Wikipedias</title>
+	<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top">
+	<a class="brand" href="#">Proven tools for African Wikipedias</a>
+	<nav aria-label="Sections">
+		<a href="#live">Live demo</a> <a href="#a">Reference Rescue</a>
+		<a href="#b">Hooked Letters</a>
+		<a href="#c">Citation Alert</a>
+		<a href="#d">Fix-it notes</a>
+		<a href="#e">Health Check</a>
+		<a href="#install">Getting it onto a wiki</a>
+		<a href="#limits">Limits</a>
+	</nav>
+</header>
+
+<main>
+	<section class="hero">
+		<h1>Fixes that big Wikipedias already have, built into Hausa, Yoruba and Igbo Wikipedia</h1>
+		<p>Every tool here runs <b>inside the wiki's own pages</b>: the article, the visual editor, the source editor, the save button. Nothing to visit, nothing to install from outside. Each one adds the missing African-language piece, and none of them saves anything without the editor's click.</p>
+		<p class="hero-links"><a class="btn primary" href="../?path=/story/flows-0-getting-the-tools-onto-each-wiki--igbo">Open the working prototype</a> <a class="btn" href="#install">How a wiki adds them</a></p>
+		<p class="small">Wiki Mentor Africa Innov-a-thon, December 2026. Code MIT; word list and help texts CC BY-SA 4.0. Prototype pages are real pages from each wiki, rendered by each wiki's own parser, with each wiki's real interface labels.</p>
+	</section>
+
+	<section id="live" class="tool">
+		<p class="tag">Working on live Hausa Wikipedia · 18 Dec 2026</p>
+		<h2>Not only a prototype: installed on a real editor account, used on real articles</h2>
+		<p>A normal editor account (no admin rights) put the tool's code on its own user page and added one line to its <code>common.js</code>. From then on the tool appears by itself on broken articles. Nothing was published in this demo.</p>
+		<p><img src="media/reference-rescue-real-install-hawiki.gif" alt="Recording with English captions: Reference Rescue installed on a user account and fixing a real Hausa Wikipedia article" loading="lazy" style="max-width:100%;border:1px solid #c8ccd1"></p>
+		<table>
+			<thead><tr><th>Real Hausa article</th><th>Cite errors before → after</th></tr></thead>
+			<tbody>
+				<tr><td>Babban Dajin Northumberland</td><td>2 → 0</td></tr>
+				<tr><td>Ido da aka yi wa Deotale</td><td>1 → 0</td></tr>
+				<tr><td>Dabenarti</td><td>1 → 0</td></tr>
+				<tr><td>Ibrahima Cissé</td><td>1 → 1 (note copied; page also needs a notes list, which the tool doesn't add yet)</td></tr>
+			</tbody>
+		</table>
+		<p><b>Try it yourself (logged in on ha.wikipedia.org):</b> add this line to your own <code>User:&lt;you&gt;/common.js</code>. Only you see the tool; remove the line to stop.</p>
+		<pre>mw.loader.load( '/w/index.php?title=User:Essa237/refrescue.js&amp;action=raw&amp;ctype=text/javascript' );</pre>
+		<p>Hooked Letters was also run on a real page ("Jamus": "alaka" → "alaƙa"): <a href="media/ptaf-live-hawiki-demo.gif">first recording</a>. Full record: <code>docs/demo/LIVE-RUN.md</code>.</p>
+	</section>
+
+	<section id="a" class="tool">
+		<p class="tag">A · Reference Rescue · Hausa, Yoruba</p>
+		<h2>Translated articles lose their references</h2>
+		<div class="cols">
+			<div>
+				<h3>The problem</h3>
+				<p>When an article is translated from English with Content Translation, the footnote text is often not carried over. The reader sees a red <i>"Cite error"</i> instead of a source.</p>
+				<p class="stat"><b>20,874</b> Hausa pages and <b>1,763</b> Yoruba pages are in "Pages with reference errors". 29 of 30 sampled Hausa error pages came from Content Translation, and all 28 sampled missing references were still in the English article.</p>
+			</div>
+			<div>
+				<h3>What the tool does</h3>
+				<p>One click reads the English article the page was translated from, copies the missing reference text into the source editor, and fills the edit summary. The editor checks the diff and publishes.</p>
+				<h3>Where it appears</h3>
+				<ul>
+					<li>A short notice at the top of an affected article.</li>
+					<li>"Fix missing references" in the <i>Tools</i> menu.</li>
+					<li>A button in the source editor (<i>Gyara masomi</i> / <i>Àtúnṣe àmìọ̀rọ̀</i>). In the visual editor it points to the source editor.</li>
+				</ul>
+			</div>
+		</div>
+		<p class="try">See it end to end: <a href="../?path=/story/flows-a-reference-rescue--hausa">Hausa · Dabenarti</a> · <a href="../?path=/story/flows-a-reference-rescue--yoruba">Yoruba · Ituen Basi</a></p>
+		<p class="note">Not the same as <b>SourceWiki</b> (another tool in this hackathon): SourceWiki helps communities decide <i>whether a source is reliable</i>; Reference Rescue restores <i>a reference the translation dropped</i>. They work well together.</p>
+	</section>
+
+	<section id="b" class="tool">
+		<p class="tag">B · Hooked Letters · Hausa</p>
+		<h2>Hausa words lose their ɓ, ɗ and ƙ</h2>
+		<div class="cols">
+			<div>
+				<h3>The problem</h3>
+				<p>Most keyboards have no ɓ, ɗ or ƙ, so editors type <i>alaka</i> for <i>alaƙa</i>, <i>kananan</i> for <i>ƙananan</i>. Search and readers both suffer.</p>
+				<p class="stat">"kasar" appears in <b>18,981</b> Hausa articles, "ƙasar" in <b>30,664</b>. Wikipedia's Edit Check can flag such words, but Hausa has no word list for it.</p>
+			</div>
+			<div>
+				<h3>What the tool does</h3>
+				<p>A reviewed list of plain → hooked spellings, generated from Hausa Wikipedia's own text. Wikipedia's built-in Edit Check reads it.</p>
+				<h3>Where it appears</h3>
+				<ul>
+					<li><b>Visual editor (<i>Gyara</i>):</b> while typing, a card asks <i>Sauya "alaka" da "alaƙa"?</i> with <i>Maye gurbi</i> (Replace) and <i>yi watsi da</i> (Dismiss).</li>
+					<li><b>Source editor:</b> a "Check letters" button lists the words; "Replace this one" for each. Nothing is replaced all at once.</li>
+				</ul>
+			</div>
+		</div>
+		<p class="try">See it end to end: <a href="../?path=/story/flows-b-hooked-letters--visual-editor">visual editor</a> · <a href="../?path=/story/flows-b-hooked-letters--source-editor">source editor</a></p>
+		<p class="note">The list in the prototype is a <b>demo, not yet reviewed by Hausa speakers</b>. It goes live only after review.</p>
+	</section>
+
+	<section id="c" class="tool">
+		<p class="tag">C · Citation Alert · Hausa, Igbo, Yoruba</p>
+		<h2>Editors never learn their citation broke</h2>
+		<div class="cols">
+			<div>
+				<h3>The problem</h3>
+				<p>A date written "12th Jan 2020" or a missing title breaks a citation. The red message hides in the reference list, in English, and nobody tells the editor.</p>
+				<p class="stat"><b>15,401</b> citation-error memberships on Hausa Wikipedia alone.</p>
+			</div>
+			<div>
+				<h3>What the tool does</h3>
+				<p>Right after a save, it compares the page's error categories before and after. If the edit added one, only that editor sees a short box with a "How to fix" link to the right help section.</p>
+				<h3>Where it appears</h3>
+				<ul>
+					<li>A yellow box at the top of the page right after publishing, from the source editor <b>or</b> the visual editor.</li>
+					<li>Silent when the edit added no error, or the error was already there.</li>
+				</ul>
+			</div>
+		</div>
+		<p class="try">See it end to end: <a href="../?path=/story/flows-c-citation-alert--hausa">Hausa</a> · <a href="../?path=/story/flows-c-citation-alert--igbo">Igbo</a> · <a href="../?path=/story/flows-c-citation-alert--yoruba">Yoruba</a></p>
+	</section>
+
+	<section id="d" class="tool">
+		<p class="tag">D · Fix-it notes · Hausa, Somali, Dagbani</p>
+		<h2>Broken site code that only a few people can repair</h2>
+		<div class="cols">
+			<div>
+				<h3>The problem</h3>
+				<ul>
+					<li><b>Hausa:</b> since 18 Nov 2026 no site-wide JavaScript runs for anyone (one line of newer JavaScript in MediaWiki:Common.js).</li>
+					<li><b>Somali:</b> 10 gadgets fail to load: their program code was machine-translated.</li>
+					<li><b>Dagbani:</b> articles show a red Lua error from Module:Portal.</li>
+				</ul>
+			</div>
+			<div>
+				<h3>What we hand over</h3>
+				<p>Not a tool: for each wiki, the exact fix, a way to test it without risk, the rollback, and a message ready to post. The local admin applies it; we edit no wiki.</p>
+			</div>
+		</div>
+		<p class="try">See before and after: <a href="../?path=/story/flows-d-fix-it-notes--d-1-hausa">Hausa</a> · <a href="../?path=/story/flows-d-fix-it-notes--d-2-somali">Somali</a> · <a href="../?path=/story/flows-d-fix-it-notes--d-3-dagbani">Dagbani</a></p>
+	</section>
+
+	<section id="e" class="tool">
+		<p class="tag">E · Wiki Health Check · every African-language Wikipedia</p>
+		<h2>Nobody sees when a wiki's own code breaks</h2>
+		<div class="cols">
+			<div>
+				<h3>The problem</h3>
+				<p>When a site script or gadget fails, nothing on the page says so. Each visitor's browser logs an error and the feature silently disappears. Hausa's site JavaScript stopped for everyone on 18 Nov 2026 and was still broken a month later.</p>
+				<p class="stat" id="e-stat">First real run (18 Dec 2026): <b>28</b> African-language Wikipedias and <b>181</b> gadgets checked in a few minutes. It found Hausa's broken site script and <b>12</b> broken Somali gadget pages, the same ones we had found by hand. <b>21 of the 28</b> wikis have no interface administrator, so nobody local can fix site code there.</p>
+			</div>
+			<div>
+				<h3>What the tool does</h3>
+				<p>It asks every wiki what a browser asks, reads the errors, counts pages in each wiki's own error categories, and drafts a fix-it note for each problem: what breaks, who can fix it, the revision to roll back to, how to test.</p>
+				<h3>Why it reaches every language</h3>
+				<p>It needs no knowledge of the language, so it covers every wiki on its list from day one. It only reads; a person checks each note and posts it.</p>
+			</div>
+		</div>
+		<p class="try">See the report: <a href="../?path=/story/flows-e-wiki-health-check--report">last real run</a></p>
+	</section>
+
+	<section id="install">
+		<h2>How a wiki adds them</h2>
+		<table>
+			<thead><tr><th>Wiki</th><th>Gets</th><th>Added by</th></tr></thead>
+			<tbody>
+				<tr><td>Hausa</td><td>A, B, C</td><td>Interface administrator (gadget pages + <code>Gadgets-definition-ha.txt</code>); any sysop for the reviewed word list</td></tr>
+				<tr><td>Yoruba</td><td>A, C</td><td>Interface administrator (<code>Gadgets-definition-yo.txt</code>)</td></tr>
+				<tr><td>Igbo</td><td>C (IgboRefBot already covers A)</td><td>Interface administrator (<code>Gadgets-definition-ig.txt</code>)</td></tr>
+			</tbody>
+		</table>
+		<ol>
+			<li><b>Try it alone:</b> any editor loads the tool from their own <code>common.js</code>. Only they see it.</li>
+			<li><b>Opt in:</b> once installed, editors tick it in <i>Preferences → Gadgets</i>.</li>
+			<li><b>On for everyone:</b> only after the community agrees on the village pump.</li>
+		</ol>
+		<p class="try"><a href="../?path=/story/flows-0-getting-the-tools-onto-each-wiki--hausa">See the install flow on Hausa</a> · <a href="../?path=/story/flows-0-getting-the-tools-onto-each-wiki--yoruba">Yoruba</a> · <a href="../?path=/story/flows-0-getting-the-tools-onto-each-wiki--igbo">Igbo</a></p>
+	</section>
+
+	<section id="limits">
+		<h2>Honest limits</h2>
+		<ul>
+			<li>Tool messages are in English until speakers translate them. We do no machine translation of Hausa, Igbo or Yoruba.</li>
+			<li>The hooked-letter list is a demo until Hausa speakers review it.</li>
+			<li>Reference Rescue works only on pages made with Content Translation, and only when the English reference still exists.</li>
+			<li>The prototype keeps saves in memory; nothing is sent to Wikipedia. The Edit Check card is an imitation of Wikipedia's own code, using its real labels.</li>
+			<li>Nothing is on any wiki yet. Each community decides.</li>
+		</ul>
+	</section>
+</main>
+<footer class="small">Code: MIT. Word list and help texts: CC BY-SA 4.0. Page content in the prototype: CC BY-SA 4.0, from each Wikipedia (see page histories).</footer>
+</body>
+</html>

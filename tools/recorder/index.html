@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo recorder with captions (local)</title>
+<style>
+	body { font: 16px/1.5 system-ui, sans-serif; margin: 0; background: #f8f9fa; color: #202122; }
+	main { max-width: 900px; margin: 0 auto; padding: 24px; }
+	h1 { font-size: 1.6em; margin: 0 0 4px; }
+	.note { color: #54595d; margin: 0 0 20px; }
+	fieldset { border: 1px solid #c8ccd1; border-radius: 8px; background: #fff; margin: 0 0 16px; padding: 12px 16px; }
+	legend { font-weight: 600; }
+	label { display: block; margin: 6px 0; }
+	textarea { width: 100%; box-sizing: border-box; font: 15px/1.5 system-ui, sans-serif; min-height: 260px; padding: 8px; }
+	button { font: inherit; padding: 10px 18px; border-radius: 6px; border: 1px solid #a2a9b1; background: #fff; cursor: pointer; margin-right: 8px; }
+	button.primary { background: #36c; border-color: #36c; color: #fff; font-weight: 600; }
+	button.stop { background: #d33; border-color: #d33; color: #fff; font-weight: 600; }
+	button:disabled { opacity: .45; cursor: default; }
+	#status { font-size: 1.2em; margin: 12px 0; min-height: 1.5em; }
+	#error { color: #d33; font-weight: 600; }
+	video { width: 100%; background: #000; border-radius: 8px; margin-top: 12px; }
+	ol li { margin-bottom: 4px; }
+	.hint { color: #54595d; font-size: .9em; }
+</style>
+</head>
+<body>
+<main>
+	<h1>Demo recorder with captions</h1>
+	<p class="note">Records a browser tab with your voice and English captions drawn onto the video, into a file on this computer. Nothing is uploaded, no account. Uses only Chrome's built-in screen recording.</p>
+
+	<fieldset>
+		<legend>Captions: one per line, shown in order</legend>
+		<textarea id="captions" spellcheck="true"></textarea>
+		<p class="hint">Start a line with a short label and a colon to show it in blue, e.g. "Step 1 of 6: ...". Leave the box empty for no captions.</p>
+	</fieldset>
+
+	<fieldset>
+		<legend>Options</legend>
+		<label><input type="checkbox" id="mic" checked> Record my voice (microphone)</label>
+		<label><input type="checkbox" id="sysaudio"> Also record the tab's sound</label>
+	</fieldset>
+
+	<p>
+		<button class="primary" id="start" type="button">Start recording</button>
+		<button class="stop" id="stop" type="button" disabled>Stop</button>
+	</p>
+	<p id="status" role="status" aria-live="polite"></p>
+	<p id="error" role="alert"></p>
+
+	<div id="result" hidden>
+		<video id="preview" controls></video>
+		<p><a id="download" download><button class="primary" type="button">Download the video</button></a> <span id="size"></span></p>
+	</div>
+
+	<fieldset>
+		<legend>How to use</legend>
+		<ol>
+			<li>Open the page where the demo starts in another tab (for the default captions: Hausa Wikipedia, logged in).</li>
+			<li>Click <b>Start recording</b>. Chrome asks what to share: pick that <b>tab</b>, then <b>Share</b>. A tab shows only the page: no browser bar, other tabs or extensions.</li>
+			<li>A small control window opens on top. Click <b>Next caption</b> each time you reach the next step, and talk through it.</li>
+			<li>Click <b>Stop</b> in the small window (or Chrome's "Stop sharing"), check the preview, then <b>Download the video</b> (.webm).</li>
+		</ol>
+		<p class="hint">The control window needs Chrome 116 or newer. Without it, captions advance with the button on this page instead.</p>
+	</fieldset>
+</main>
+
+<script>
+'use strict';
+( function () {
+	const DEFAULT_CAPTIONS = [
+		'Reference Rescue: fixing broken references in Hausa Wikipedia articles that were translated from English.',
+		'Step 1 of 6: A normal logged-in editor on Hausa Wikipedia. No admin rights are needed.',
+		'Step 2 of 6: The editor saves the tool\'s code on their own user page (User:<name>/refrescue.js). Only they can edit it.',
+		'Step 3 of 6: One line in their own common.js loads the tool. Only this editor sees it.',
+		'Step 4 of 6: A real article made with Content Translation. Readers see red "Cite error" lines: references lost their text.',
+		'Step 5 of 6: The tool shows this notice. One click opens the source editor and copies the missing references from the English article.',
+		'Step 6 of 6: Wikipedia\'s own "Show changes": only the reference text is added. The editor checks, then publishes. The tool never publishes by itself.',
+		'Later: an interface admin can make it a tick-box gadget in Preferences, for every editor who wants it.'
+	];
+	const $ = ( id ) => document.getElementById( id );
+	const ui = { start: $( 'start' ), stop: $( 'stop' ), status: $( 'status' ), error: $( 'error' ) };
+	$( 'captions' ).value = DEFAULT_CAPTIONS.join( '\n' );
+
+	let recorder = null;
+	let chunks = [];
+	let streams = [];
+	let audioCtx = null;
+	let pip = null;
+	let drawing = false;
+	let captions = [];
+	let index = 0;
+	let startedAt = 0;
+
+	function elapsed() {
+		const s = Math.floor( ( Date.now() - startedAt ) / 1000 );
+		return String( Math.floor( s / 60 ) ).padStart( 2, '0' ) + ':' + String( s % 60 ).padStart( 2, '0' );
+	}
+
+	// ---- caption drawing ----
+	function wrap( ctx, text, maxWidth ) {
+		const words = text.split( /\s+/ );
+		const lines = [];
+		let line = '';
+		words.forEach( ( w ) => {
+			const test = line ? line + ' ' + w : w;
+			if ( ctx.measureText( test ).width > maxWidth && line ) {
+				lines.push( line );
+				line = w;
+			} else {
+				line = test;
+			}
+		} );
+		if ( line ) {
+			lines.push( line );
+		}
+		return lines;
+	}
+
+	function drawCaption( ctx, w, h, text ) {
+		if ( !text ) {
+			return;
+		}
+		const size = Math.max( 18, Math.round( h / 30 ) );
+		const pad = Math.round( size * 0.8 );
+		const boxW = Math.min( w * 0.86, size * 46 );
+		ctx.font = '600 ' + size + 'px system-ui, sans-serif';
+		const m = /^([^:]{1,24}):\s*(.*)$/.exec( text );
+		const label = m ? m[ 1 ] + '  ' : '';
+		const body = m ? m[ 2 ] : text;
+		const lines = wrap( ctx, label + body, boxW - pad * 2 );
+		const lineH = Math.round( size * 1.35 );
+		const boxH = lines.length * lineH + pad * 2;
+		const x = Math.round( ( w - boxW ) / 2 );
+		const y = h - boxH - Math.round( h * 0.04 );
+		ctx.fillStyle = 'rgba(16, 20, 24, 0.9)';
+		ctx.beginPath();
+		ctx.roundRect( x, y, boxW, boxH, 12 );
+		ctx.fill();
+		ctx.fillStyle = '#36c';
+		ctx.fillRect( x, y + 8, 8, boxH - 16 );
+		ctx.textBaseline = 'top';
+		lines.forEach( ( l, i ) => {
+			let cx = x + pad + 6;
+			const cy = y + pad + i * lineH;
+			if ( i === 0 && label && l.startsWith( label ) ) {
+				ctx.fillStyle = '#8cf';
+				ctx.fillText( label, cx, cy );
+				cx += ctx.measureText( label ).width;
+				l = l.slice( label.length );
+			}
+			ctx.fillStyle = '#fff';
+			ctx.fillText( l, cx, cy );
+		} );
+	}
+
+	// ---- floating control window (Document Picture-in-Picture) ----
+	function controlHtml( doc ) {
+		doc.body.style.cssText = 'margin:0;font:15px/1.4 system-ui,sans-serif;background:#101418;color:#fff;padding:10px';
+		doc.body.innerHTML = '';
+		const time = doc.createElement( 'div' );
+		time.id = 't';
+		time.style.cssText = 'color:#f88;font-weight:700;margin-bottom:6px';
+		const cap = doc.createElement( 'div' );
+		cap.id = 'c';
+		cap.style.cssText = 'min-height:3.6em;margin-bottom:8px;color:#ddd';
+		const row = doc.createElement( 'div' );
+		const mk = ( label, bg, fn ) => {
+			const b = doc.createElement( 'button' );
+			b.textContent = label;
+			b.style.cssText = 'font:inherit;font-weight:600;padding:8px 12px;margin-right:6px;border:0;border-radius:6px;color:#fff;cursor:pointer;background:' + bg;
+			b.addEventListener( 'click', fn );
+			row.appendChild( b );
+			return b;
+		};
+		mk( 'Back', '#555', () => move( -1 ) );
+		mk( 'Next caption', '#36c', () => move( 1 ) );
+		mk( 'Stop', '#d33', stopRecording );
+		doc.body.append( time, cap, row );
+	}
+
+	function refreshControls() {
+		const text = captions[ index ] || '(no caption)';
+		const label = 'Caption ' + ( captions.length ? index + 1 : 0 ) + ' of ' + captions.length;
+		ui.status.textContent = 'Recording ' + elapsed() + ' · ' + label;
+		if ( pip ) {
+			pip.document.getElementById( 't' ).textContent = '● REC ' + elapsed() + '   ' + label;
+			pip.document.getElementById( 'c' ).textContent = text;
+		}
+	}
+
+	function move( step ) {
+		index = Math.min( Math.max( index + step, 0 ), Math.max( captions.length - 1, 0 ) );
+		refreshControls();
+	}
+
+	function stopAll() {
+		drawing = false;
+		streams.forEach( ( s ) => s.getTracks().forEach( ( t ) => t.stop() ) );
+		streams = [];
+		if ( audioCtx ) {
+			audioCtx.close();
+			audioCtx = null;
+		}
+		if ( pip ) {
+			pip.close();
+			pip = null;
+		}
+		$( 'fallback-next' )?.remove();
+	}
+
+	let narrationOut = null;
+	let framesDrawn = 0;
+	let recordedBytes = 0;
+	let lastVideoTime = -1;
+	/**
+	 * Play a narration clip (a URL on this server) into the recording, and on the speakers
+	 * so the presenter hears it. Resolves when the clip ends.
+	 *
+	 * @param {string} url
+	 * @return {Promise<number>} The clip length in seconds
+	 */
+	window.playNarration = async function ( url ) {
+		if ( !audioCtx || !narrationOut ) {
+			throw new Error( 'Not recording' );
+		}
+		const res = await fetch( url );
+		if ( !res.ok ) {
+			throw new Error( 'Narration clip not found: ' + url );
+		}
+		const clip = await audioCtx.decodeAudioData( await res.arrayBuffer() );
+		// Skip the silence before and after the speech (recorded clips start with a pause).
+		const data = clip.getChannelData( 0 );
+		let first = 0;
+		let last = data.length - 1;
+		while ( first < last && Math.abs( data[ first ] ) < 0.03 ) {
+			first++;
+		}
+		while ( last > first && Math.abs( data[ last ] ) < 0.03 ) {
+			last--;
+		}
+		const from = Math.max( 0, first / clip.sampleRate - 0.15 );
+		const to = Math.min( clip.duration, last / clip.sampleRate + 0.3 );
+		const src = audioCtx.createBufferSource();
+		src.buffer = clip;
+		src.connect( narrationOut );
+		src.connect( audioCtx.destination );
+		await new Promise( ( resolve ) => {
+			src.onended = resolve;
+			src.start( 0, from, to - from );
+		} );
+		return to - from;
+	};
+
+	async function start() {
+		ui.error.textContent = '';
+		$( 'result' ).hidden = true;
+		if ( !navigator.mediaDevices || !navigator.mediaDevices.getDisplayMedia || !window.MediaRecorder ) {
+			ui.error.textContent = 'This browser cannot record the screen. Use a recent Chrome and open this page from localhost (pnpm recorder).';
+			return;
+		}
+		captions = $( 'captions' ).value.split( '\n' ).map( ( l ) => l.trim() ).filter( Boolean );
+		index = 0;
+		try {
+			// Open the control window first: it must come from the click.
+			if ( window.documentPictureInPicture ) {
+				pip = await documentPictureInPicture.requestWindow( { width: 420, height: 170 } );
+				controlHtml( pip.document );
+				pip.addEventListener( 'pagehide', () => {
+					pip = null;
+				} );
+			}
+			const display = await navigator.mediaDevices.getDisplayMedia( {
+				video: { frameRate: 30 },
+				audio: $( 'sysaudio' ).checked,
+				selfBrowserSurface: 'exclude',
+				preferCurrentTab: false
+			} );
+			streams.push( display );
+			// For the presenter's own checks: is the shared tab still sending frames?
+			window.recorderStatus = () => {
+				const t = display.getVideoTracks()[ 0 ];
+				return { state: t.readyState, muted: t.muted, drawn: framesDrawn, bytes: recordedBytes, direct: !captions.length };
+			};
+			const audioIn = display.getAudioTracks().length ? [ display ] : [];
+			if ( $( 'mic' ).checked ) {
+				const mic = await navigator.mediaDevices.getUserMedia( { audio: { echoCancellation: true, noiseSuppression: true } } );
+				streams.push( mic );
+				audioIn.push( mic );
+			}
+
+			// Draw the shared tab plus the caption onto a canvas, and record the canvas.
+			const video = document.createElement( 'video' );
+			video.muted = true;
+			video.srcObject = display;
+			await video.play();
+			const settings = display.getVideoTracks()[ 0 ].getSettings();
+			const canvas = document.createElement( 'canvas' );
+			canvas.width = settings.width || video.videoWidth || 1280;
+			canvas.height = settings.height || video.videoHeight || 720;
+			const ctx = canvas.getContext( '2d' );
+			drawing = true;
+			// The control window is visible, so its animation frames keep running while
+			// this page is in the background; without it, fall back to a timer.
+			const tick = () => {
+				if ( !drawing ) {
+					return;
+				}
+				if ( video.videoWidth && ( canvas.width !== video.videoWidth || canvas.height !== video.videoHeight ) ) {
+					canvas.width = video.videoWidth;
+					canvas.height = video.videoHeight;
+				}
+				ctx.drawImage( video, 0, 0, canvas.width, canvas.height );
+				if ( video.currentTime !== lastVideoTime ) {
+					lastVideoTime = video.currentTime;
+					framesDrawn++;
+				}
+				drawCaption( ctx, canvas.width, canvas.height, captions[ index ] );
+				if ( pip ) {
+					pip.requestAnimationFrame( tick );
+				} else {
+					setTimeout( tick, 33 );
+				}
+			};
+			tick();
+
+			// With no captions to draw, record the shared tab's own video track: it does not
+			// depend on any drawing loop, so a hidden or covered window cannot freeze it.
+			const tracks = captions.length ?
+				canvas.captureStream( 30 ).getVideoTracks() :
+				display.getVideoTracks();
+			// Always mix audio, so a narration clip can be added even with no mic or tab sound.
+			audioCtx = new AudioContext();
+			const dest = audioCtx.createMediaStreamDestination();
+			audioIn.forEach( ( s ) => audioCtx.createMediaStreamSource( s ).connect( dest ) );
+			tracks.push( dest.stream.getAudioTracks()[ 0 ] );
+			narrationOut = dest;
+			const type = [ 'video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm' ]
+				.find( ( t ) => MediaRecorder.isTypeSupported( t ) ) || '';
+			recorder = new MediaRecorder( new MediaStream( tracks ), type ? { mimeType: type } : undefined );
+			chunks = [];
+			recorder.ondataavailable = ( e ) => {
+				if ( e.data && e.data.size ) {
+					chunks.push( e.data );
+					recordedBytes += e.data.size;
+				}
+			};
+			recorder.onstop = finish;
+			recorder.onerror = ( e ) => {
+				ui.error.textContent = 'Recording failed: ' + ( ( e.error && e.error.message ) || 'unknown error' ) + '. Nothing was saved.';
+			};
+			display.getVideoTracks()[ 0 ].addEventListener( 'ended', stopRecording );
+			recorder.start( 1000 );
+			startedAt = Date.now();
+			const clock = setInterval( () => {
+				if ( !recorder || recorder.state === 'inactive' ) {
+					clearInterval( clock );
+					return;
+				}
+				refreshControls();
+			}, 500 );
+			if ( !pip ) {
+				const b = document.createElement( 'button' );
+				b.id = 'fallback-next';
+				b.className = 'primary';
+				b.type = 'button';
+				b.textContent = 'Next caption';
+				b.addEventListener( 'click', () => move( 1 ) );
+				ui.stop.after( b );
+			}
+			refreshControls();
+			ui.start.disabled = true;
+			ui.stop.disabled = false;
+		} catch ( err ) {
+			stopAll();
+			ui.error.textContent = err && err.name === 'NotAllowedError' ?
+				'Recording was not started: sharing or the microphone was not allowed.' :
+				'Recording was not started: ' + ( ( err && err.message ) || err );
+		}
+	}
+
+	function stopRecording() {
+		if ( recorder && recorder.state !== 'inactive' ) {
+			recorder.stop();
+		}
+	}
+
+	function finish() {
+		const length = elapsed();
+		stopAll();
+		ui.start.disabled = false;
+		ui.stop.disabled = true;
+		if ( !chunks.length ) {
+			ui.status.textContent = '';
+			ui.error.textContent = 'Nothing was recorded.';
+			return;
+		}
+		const blob = new Blob( chunks, { type: chunks[ 0 ].type || 'video/webm' } );
+		const url = URL.createObjectURL( blob );
+		$( 'preview' ).src = url;
+		const stamp = new Date().toISOString().slice( 0, 19 ).replace( /[T:]/g, '-' );
+		$( 'download' ).href = url;
+		$( 'download' ).download = 'demo-' + stamp + '.webm';
+		$( 'size' ).textContent = length + ', ' + ( blob.size / 1048576 ).toFixed( 1 ) + ' MB';
+		$( 'result' ).hidden = false;
+		ui.status.textContent = 'Finished. Check the preview, then download.';
+		window.focus();
+	}
+
+	ui.start.addEventListener( 'click', start );
+	ui.stop.addEventListener( 'click', stopRecording );
+}() );
+</script>
+</body>
+</html>

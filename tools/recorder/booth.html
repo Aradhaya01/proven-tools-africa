@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Voice booth: record the narration</title>
+<style>
+	body { font-family: system-ui, sans-serif; max-width: 860px; margin: 32px auto; padding: 0 20px; color: #202122; }
+	h1 { font-size: 26px; margin-bottom: 4px; }
+	.help { color: #54595d; margin-top: 0; }
+	.line { border: 1px solid #c8ccd1; border-radius: 8px; padding: 14px 16px; margin: 12px 0; }
+	.line.is-current { border: 2px solid #36c; background: #f8f9fa; }
+	.line p { font-size: 22px; line-height: 1.5; margin: 6px 0 12px; }
+	.num { font-weight: 700; color: #36c; }
+	.state { margin-left: 8px; font-size: 14px; color: #54595d; }
+	.state.is-saved { color: #14866d; font-weight: 700; }
+	button { font: inherit; padding: 6px 14px; border-radius: 6px; border: 1px solid #a2a9b1; background: #fff; cursor: pointer; margin-right: 6px; }
+	button.rec { background: #d73333; color: #fff; border-color: #d73333; }
+	button:disabled { opacity: .5; cursor: default; }
+	.err { color: #d73333; font-weight: 700; }
+</style>
+</head>
+<body>
+<h1>Voice booth</h1>
+<p class="help">Read each line in your own voice. Click <b>Record</b>, read the line, click <b>Stop</b>. Listen with <b>Play</b>; if you like it, it is already saved; if not, record again. Already recorded on your phone? Use the file button to upload that line instead. Use a quiet room. Nothing leaves this computer: clips are saved in the project folder (site/video/voice).</p>
+<p id="err" class="err" role="alert"></p>
+<div id="lines"></div>
+<script>
+( function () {
+	'use strict';
+	const LINES = [
+		'Proven tools for African Wikipedias. Three small tools that big Wikipedias already rely on, now built for Hausa, Yoruba and Igbo Wikipedia. Everything you are about to see is live, on real Hausa Wikipedia, on a normal editor account.',
+		'Small Wikipedias grow through translation and new editors. That brings three everyday problems: references that break when an article is translated, missing hooked letters, and citation errors that nobody notices.',
+		'First, how the tools reach editors. We are not administrators of Hausa Wikipedia, so we ran the tools the way any editor can: as personal scripts on our own account. Everything you will see on Hausa Wikipedia was done this way.',
+		'The easier way comes once an interface admin adds them. Then any editor just ticks a box in Preferences, under Gadgets. Here is that screen on our test wiki, which runs the same software as Wikipedia. Tick the three tools, save, and they are on. No code.',
+		'Tool one: Reference Rescue. This article was translated from English, and its references broke. Readers see red error messages instead of sources.',
+		'The tool notices the problem by itself, and shows this notice to the editor. One click opens the fix.',
+		'In seconds, the tool found the two missing references in the original English article, and copied them into the Hausa text.',
+		'The editor checks the change before anything is saved. The tool never publishes by itself.',
+		'This is Wikipedia’s own comparison. The two missing references are now filled in, and the red errors are gone. The editor decides whether to publish.',
+		'Tool two: Hooked Letters. Hausa uses special hooked letters, and on many keyboards they are hard to type, so words get written without them.',
+		'In the editor, one click lists the words that may be missing a hooked letter, with the correct spelling next to each one.',
+		'One more click puts the right letter in. The word list belongs to the community, and Hausa speakers can review it.',
+		'Tool three: Citation Alert. A new editor writes a draft, and adds a source with a date written the wrong way.',
+		'Right after saving, the editor sees a private message: your edit added a citation error, with a link explaining how to fix it. No bot, no public warning, no waiting.',
+		'The editor fixes the date and saves again. The error and the alert are gone.',
+		'Real wiki, real articles, and the editor stays in control. Any editor can try these tools today. Proven tools for African Wikipedias.'
+	];
+	const err = document.getElementById( 'err' );
+	const box = document.getElementById( 'lines' );
+	let mic = null;
+	let rec = null;
+
+	async function getMic() {
+		if ( !mic ) {
+			mic = await navigator.mediaDevices.getUserMedia( { audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } } );
+		}
+		return mic;
+	}
+
+	LINES.forEach( ( text, i ) => {
+		const n = String( i + 1 ).padStart( 2, '0' );
+		const div = document.createElement( 'div' );
+		div.className = 'line';
+		const head = document.createElement( 'div' );
+		const num = document.createElement( 'span' );
+		num.className = 'num';
+		num.textContent = 'Line ' + ( i + 1 ) + ' of ' + LINES.length;
+		const state = document.createElement( 'span' );
+		state.className = 'state';
+		head.append( num, state );
+		const p = document.createElement( 'p' );
+		p.textContent = text;
+		const recBtn = document.createElement( 'button' );
+		recBtn.textContent = 'Record';
+		const play = document.createElement( 'button' );
+		play.textContent = 'Play';
+		const audio = new Audio();
+		const upload = document.createElement( 'input' );
+		upload.type = 'file';
+		upload.accept = 'audio/*';
+		upload.setAttribute( 'aria-label', 'Upload a recording for line ' + ( i + 1 ) );
+		upload.addEventListener( 'change', async () => {
+			const f = upload.files[ 0 ];
+			if ( !f ) {
+				return;
+			}
+			const res = await fetch( '/voice/' + n, { method: 'PUT', body: f } );
+			err.textContent = res.ok ? '' : 'Line ' + ( i + 1 ) + ' was not saved: ' + ( await res.text() );
+			refresh();
+		} );
+		div.append( head, p, recBtn, play, upload );
+		box.appendChild( div );
+
+		function refresh() {
+			fetch( '/voice/' + n + '?mine=1', { method: 'HEAD' } ).then( ( r ) => {
+				state.textContent = r.ok ? 'Saved (your voice)' : 'Not recorded yet';
+				state.classList.toggle( 'is-saved', r.ok );
+				play.disabled = !r.ok;
+			} );
+		}
+		refresh();
+		play.addEventListener( 'click', () => {
+			audio.src = '/voice/' + n + '?mine=1&t=' + Date.now();
+			audio.play();
+		} );
+		recBtn.addEventListener( 'click', async () => {
+			err.textContent = '';
+			if ( rec && rec.state === 'recording' ) {
+				rec.stop();
+				return;
+			}
+			try {
+				const chunks = [];
+				rec = new MediaRecorder( await getMic(), { mimeType: 'audio/webm;codecs=opus' } );
+				rec.ondataavailable = ( e ) => chunks.push( e.data );
+				rec.onstop = async () => {
+					recBtn.textContent = 'Record again';
+					recBtn.classList.remove( 'rec' );
+					div.classList.remove( 'is-current' );
+					const res = await fetch( '/voice/' + n, { method: 'PUT', body: new Blob( chunks, { type: 'audio/webm' } ) } );
+					if ( !res.ok ) {
+						err.textContent = 'Line ' + ( i + 1 ) + ' was not saved: ' + ( await res.text() );
+					}
+					refresh();
+				};
+				rec.start();
+				recBtn.textContent = 'Stop';
+				recBtn.classList.add( 'rec' );
+				div.classList.add( 'is-current' );
+			} catch ( e ) {
+				err.textContent = 'Could not use the microphone: ' + e.message;
+			}
+		} );
+	} );
+}() );
+</script>
+</body>
+</html>
