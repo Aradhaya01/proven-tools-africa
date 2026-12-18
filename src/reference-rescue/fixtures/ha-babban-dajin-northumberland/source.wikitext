@@ -1,0 +1,38 @@
+{{Use dmy dates|date=April 2022}}
+The '''Great Northumberland Forest''' is a [[Reforestation|proposed new forest]] in the [[north of England]].  Announced in September 2019, it is intended that up to a million trees will be planted between 2020 and 2024.
+[[File:Lime tree planted at Kirkharle on launch day.jpg|thumb|upright=1.3|alt=A small lime tree in a wood cage against a blue winter sky with a plaque attached to the cage|A lime tree planted at [[Kirkharle]] on launch day]]
+
+== Announcement ==
+The Great Northumberland Forest<ref>{{cite web |title=Northumberland County Council website |url=https://www.northumberland.gov.uk/Economy-Regeneration/Programmes/Rural-Growth-and-Innovation.aspx |accessdate=7 October 2021  |language=en}}</ref> was announced by  [[Secretary of State for Environment, Food and Rural Affairs]] [[Theresa Villiers]] at the [[Conservative Party Conference (UK)|Conservative Party Conference]] on 27 September 2019.  It was part of a package of measures that were presented as leading to a carbon-neutral United Kingdom by 2050.  The plans had been championed by the Member of Parliament for [[Hexham]], [[Guy Opperman]], who stated that the proposed forest would help [[Biosequestration|absorb carbon dioxide from the atmosphere]], increase the provision of green space in the region for recreational purposes and provide the nucleus for a new forestry/timber industry.<ref name=nec>{{cite news |last1=Walker |first1=Jonathan |title=New 'Great Northumberland Forest' with a million trees will help save the planet |url=https://www.chroniclelive.co.uk/news/north-east-news/new-great-northumberland-forest-million-16996192 |accessdate=1 October 2019 |work=Newcastle Evening Chronicle |date=27 September 2019}}</ref>  The scheme was welcomed by [[Greenpeace]] but they noted that it was only a fraction of the 700 million new trees that they say need to be planted before 2030.<ref name=ind/>
+
+== Planned forest ==
+It is not intended to be one new forest block, but rather a more wooded county generally.  However, the project does start with three sites.  It is intended that up to one million trees will be planted across {{convert|500|ha|acre}} of land in [[Northumberland]] between 2020 and Spring 2024.<ref name=nec/><ref name=hex/>  A variety of tree types will be planted in the forest, rather than solely conifers which have been used in other new forest schemes.<ref name=ind>{{cite news |title=Tories ignore tough climate change recommendations in 2050 net zero emissions plan |url=https://www.independent.co.uk/news/uk/politics/conservative-net-zero-emissions-2050-climate-change-green-conference-a9123866.html |accessdate=1 October 2019 |work=The Independent |date=28 September 2019 |language=en}}</ref>  A new organisation, the Northumberland Woodland Creation Partnership, has been established to assist local residents, landowners and environmental groups to plan for the woodland creation.<ref name=nec/>  The forest will initially be planted at three sites on government-owned or newly acquired land.<ref name=nec/><ref name=hex>{{cite news |title=One million trees will create 'Great Forest' |url=https://www.hexham-courant.co.uk/news/17938867.one-million-trees-planted-northumberland/ |accessdate=1 October 2019 |work=Hexham Courant |date=1 October 2019 |language=en}}</ref>  The Forestry Partnership will then look to expand the forest by identifying new sites suitable for [[afforestation]], of which there is an estimated {{convert|120000|ha|acre}} in the county.<ref name=hex/><ref name=parl>{{cite web |title=Environment and Animal Welfare update:Written statement - HCWS1838 |url=https://www.parliament.uk/business/publications/written-questions-answers-statements/written-statement/Commons/2019-10-01/HCWS1838/ |website=UK Parliament |publisher=Theresa Villiers |accessdate=1 October 2019 |language=English}}</ref>
+
+Planting was timed to start ahead of the UN Climate Change Conference ([[2021 United Nations Climate Change Conference|COP26]]), which was scheduled to take place in Glasgow in November 2020<ref name="parl" /><ref>{{cite news |title=COP26: Glasgow chosen to host UN global climate summit in 2020 |url=https://www.holyrood.com/articles/news/cop26-glasgow-chosen-host-un-global-climate-summit-2020 |accessdate=1 October 2019 |work=Holyrood Magazine |date=11 September 2019 |language=en}}</ref> before its postponement to November 2021.<ref name="govuk-newdates">{{cite web|date=28 May 2020|title=New dates agreed for COP26 United Nations Climate Change Conference|url=https://www.gov.uk/government/news/new-dates-agreed-for-cop26-united-nations-climate-change-conference|website=gov.uk}}</ref>
+
+It was in the Conservative manifesto for the [[2019 United Kingdom general election]].<ref>{{Cite web|title=Conservative Manifesto|url=https://www.instituteforgovernment.org.uk/sites/default/files/publications/taking-stock-conservative-manifesto.pdf|access-date=2021-05-21|website=www.instituteforgovernment.org.uk}}</ref>
+
+The Great Northumberland Forest area is adjacent to the North East Community Forest,<ref>{{Cite web|title=England's Community Forests|url=https://englandscommunityforests.org.uk/where-are-the-forests|accessdate=15 September 2021}}</ref> which includes the local authorities of [[Tyne and Wear]] as well as [[Durham County Council]].
+
+== Planting ==
+By May 2020 [[Forestry England]] had started planting Rushy Knowe, a new {{convert|145|hectare|acre}} forest on the banks of [[Kielder Water]].  That same month it announced the purchase of  {{convert|100|hectare|acre}} of land at Monkridge, [[West Woodburn]] for the second of three sites. The third site has not yet been announced.  
+<ref>{{cite web |title=Welcome step for Great Northumberland Forest |url=https://www.northumberland.gov.uk/News/2020/May/Welcome-step-for-Great-Northumberland-Forest.aspx |publisher=Northumberland County Council |access-date=22 May 2021}}</ref>
+
+Between the announcement in 2019 and the 2023-2024 planting season, it is calculated that over {{convert|932|hectare|acre}} of woodland has been created, plus over 2.9 million individual trees in smaller schemes (hedgerow trees, individual trees e.g. in parkland style).<ref>{{cite web |title=Northumberland County Council website |url=https://www.northumberland.gov.uk/Economy-Regeneration/Programmes/Rural-Growth-and-Innovation.aspx |accessdate=30 October 2023  |language=en}}</ref> This includes tree establishment funded through Countryside Stewardship, The Woodland Carbon Fund / The Woodland Carbon Code, the Northumberland Wildlife Trust, the Rivers Trusts in the county, Farming in Protected Landscape funding, the Green Recovery Challenge Fund, and trees planted as part of planning applications.
+
+== Launch event ==
+A launch event was held at Kirkharle in November 2021.<ref>{{cite web |title=Northumberland County Council website |url=https://www.northumberland.gov.uk/Economy-Regeneration/Programmes/Rural-Growth-and-Innovation.aspx |accessdate=4 January 2022  |language=en}}</ref>  {{YouTube|RAGJhVpxNNw|"Great Northumberland Forest Launch"}}
+
+== See also ==
+*[[Northern Forest (England)]] 
+*[[National Forest (England)]]
+
+== References ==
+{{reflist}}
+
+{{Coord|55.2029|-2.1518|region:GB-ENG|format=dms|display=title}}
+
+[[Category:Forests and woodlands of Northumberland]]
+[[Category:Reforestation]]
+[[Category:Conservation in England]]
+[[Category:Northern England]]

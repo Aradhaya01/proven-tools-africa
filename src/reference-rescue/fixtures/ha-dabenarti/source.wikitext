@@ -1,0 +1,13 @@
+'''Dabenarti''' is an island in [[Sudan]], situated in the middle of the [[Nile]] near the [[Cataracts of the Nile|2nd cataract]]. It is close to [[Mirgissa]], {{convert|900|m}} from its east wall,<ref name="Reisner1960">{{cite book|last=Reisner|first=George Andrew|title=Second cataract forts: Excavated by George Andrew Reisner|url=https://books.google.com/books?id=dRohAQAAMAAJ|accessdate=15 August 2012|year=1960|publisher=Museum of Fine Arts|page=177}}</ref> and about {{convert|5|km}} south of the [[Buhen]] fortress. A [[fortification|fortress]] on the island was attributed to the [[Egypt|Egyptian]] [[Nubia|Nubian]] period. Construction began during the reign of [[Senusret I]], around 1900 BC, and was completed under [[Senusret III]]. Landing at the island fort, measuring {{convert|60|x|230|m}} in size,<ref name="Arnold2003">{{cite book|last=Arnold|first=Dieter|title=The Encyclopaedia of Ancient Egyptian Architecture|url=https://archive.org/details/encyclopaediaofa00diet|url-access=registration|accessdate=15 August 2012|year=2003|publisher=I.B.Tauris|isbn=978-1-86064-465-8|pages=[https://archive.org/details/encyclopaediaofa00diet/page/92 92]–}}</ref> was difficult, and it was never completed.<ref name="Morkot2003">{{cite book|last=Morkot|first=Robert|title=Historical Dictionary of Ancient Egyptian Warfare|url=https://books.google.com/books?id=Kdp-rCUU2UEC&pg=PA72|accessdate=15 August 2012|year=2003|publisher=Scarecrow Press|isbn=978-0-8108-4862-7|pages=72–}}</ref> With the collapse of Egyptian power at the end of the [[Middle Kingdom of Egypt|Middle Kingdom]], Dabenarti was abandoned around 1700 BC. It was examined in 1916 by [[Somers Clarke]].<ref name="Reisner1960" />
+
+==References==
+{{Reflist}}
+
+{{Islands of Sudan}}
+
+{{coord missing|Sudan}}
+
+[[Category:Islands of Sudan]]
+[[Category:Archaeological sites in Sudan]]
+[[Category:Lake Nasser]]
+[[Category:Islands of the Nile]]

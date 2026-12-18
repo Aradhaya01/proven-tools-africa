@@ -1,0 +1,32 @@
+{
+ "wiki": "ha",
+ "title": "Babban Dajin Northumberland",
+ "revid": 748782,
+ "timestamp": "2025-12-24T04:31:50Z",
+ "firstRevision": {
+  "revid": 748780,
+  "comment": "An ƙirƙira ta hanyar fassara shafin \"[[:en:Special:Redirect/revision/1237404958|Great Northumberland Forest]]\"",
+  "tags": [
+   "contenttranslation",
+   "contenttranslation-v2"
+  ]
+ },
+ "licence": "CC BY-SA 4.0, text from Wikipedia (see page history)",
+ "source": {
+  "lang": "en",
+  "revid": 1237404958,
+  "title": "Great Northumberland Forest"
+ },
+ "wikiReportedUndefined": [
+  "hex",
+  "nec"
+ ],
+ "wikiErrorsAll": [
+  "Cite error: Invalid <ref> tag; no text was provided for refs named \"hex\".",
+  "Cite error: Invalid <ref> tag; no text was provided for refs named \"nec\"."
+ ],
+ "expectedOrphans": [
+  "|hex",
+  "|nec"
+ ]
+}

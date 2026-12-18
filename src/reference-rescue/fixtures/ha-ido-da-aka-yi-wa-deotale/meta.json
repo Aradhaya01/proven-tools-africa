@@ -1,0 +1,30 @@
+{
+ "wiki": "ha",
+ "title": "Ido da aka yi wa Deotale",
+ "revid": 934878,
+ "timestamp": "2026-09-14T00:47:09Z",
+ "firstRevision": {
+  "revid": 928054,
+  "comment": "An ƙirƙira ta hanyar fassara shafin \"[[:en:Special:Redirect/revision/1361573701|Ojas Deotale]]\"",
+  "tags": [
+   "contenttranslation",
+   "contenttranslation-v2",
+   "contenttranslation-high-unmodified-mt-text"
+  ]
+ },
+ "licence": "CC BY-SA 4.0, text from Wikipedia (see page history)",
+ "source": {
+  "lang": "en",
+  "revid": 1361573701,
+  "title": "Ojas Deotale"
+ },
+ "wikiErrorsAll": [
+  "Cite error: Invalid <ref> tag; no text was provided for refs named \":1\"."
+ ],
+ "wikiReportedUndefined": [
+  ":1"
+ ],
+ "expectedOrphans": [
+  "|:1"
+ ]
+}
