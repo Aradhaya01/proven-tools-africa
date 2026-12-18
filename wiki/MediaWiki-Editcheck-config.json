@@ -1,0 +1,9 @@
+{
+	"textMatch": {
+		"matchRules": {
+			"hausa-hooked-letters": {
+				"import": "MediaWiki:Editcheck-config-textmatch-hausa-hooked.json"
+			}
+		}
+	}
+}
