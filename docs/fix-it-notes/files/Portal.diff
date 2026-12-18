@@ -1,0 +1,24 @@
+--- raw/dag/Portal.lua	2026-12-18 14:16:20.885235803 +0100
++++ Portal.fixed.lua	2026-12-18 14:17:53.070036262 +0100
+@@ -54,6 +54,10 @@
+ local getArgs = require('Module:Arguments').getArgs
+ local yesno = require('Module:Yesno')
+ 
++-- This wiki has no Portal namespace. mw.title.new(name, "Portal") raises
++-- "unrecognized namespace name 'Portal'" there, so check once per page.
++local hasPortalNamespace = mw.site.namespaces.Portal ~= nil
++
+ -- List of non-talk namespaces which should not be tracked (Talk pages are never tracked)
+ local badNamespaces = {'user','template','draft','wikipedia'}
+ 
+@@ -124,6 +128,10 @@
+  --   trackingCat = possible tracking category
+  --   errorMsg = error message
+ function p._checkPortals(portals, args)
++	-- No Portal namespace means no portal can exist: show nothing, add no category.
++	if not hasPortalNamespace then
++		return {}, '', nil
++	end
+ 	local trackingCat = ''
+ 	local errMsg = nil
+ 	
