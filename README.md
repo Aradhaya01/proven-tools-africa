@@ -35,8 +35,8 @@ The same works with `citealert.js` and `hookedletters.js`. Step-by-step: [`docs/
 
 ## Try it online
 
-- Working prototype (every flow, in Storybook): https://proven-toolz-africa.vercel.app/
-- Landing page: https://proven-toolz-africa.vercel.app/site/index.html
+- Working prototype (every flow, in Storybook): https://proven-tools-africa.vercel.app/
+- Landing page: https://proven-tools-africa.vercel.app/site/index.html
 
 Vercel rebuilds both from `main` on every push (settings in `vercel.json`). A copy is also published to GitHub Pages by `.github/workflows/pages.yml` (https://vanessa082.github.io/proven-tools-africa/), which some networks cannot reach.
 
