@@ -1,0 +1,439 @@
+{
+	"wiki": "ig",
+	"source": {
+		"page": "Module:Citation/CS1/Configuration",
+		"revid": 642134,
+		"messages": [
+			"cite-tracking-category-cite-error"
+		]
+	},
+	"generated": "2026-12-18",
+	"categories": [
+		{
+			"name": "Pages with reference errors",
+			"kind": "cite",
+			"key": "cite-tracking-category-cite-error",
+			"helpAnchor": "reference-tags"
+		},
+		{
+			"name": "CS1 errors: ASIN",
+			"kind": "cs1",
+			"key": "err_bad_asin",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: ASIN TLD",
+			"kind": "cs1",
+			"key": "err_asintld_missing_asin",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: DOI",
+			"kind": "cs1",
+			"key": "err_bad_doi",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: HDL",
+			"kind": "cs1",
+			"key": "err_bad_hdl",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: ISBN",
+			"kind": "cs1",
+			"key": "err_bad_isbn",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: ISBN date",
+			"kind": "cs1",
+			"key": "err_invalid_isbn_date",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: ISMN",
+			"kind": "cs1",
+			"key": "err_bad_ismn",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: ISSN",
+			"kind": "cs1",
+			"key": "err_bad_issn",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: JFM",
+			"kind": "cs1",
+			"key": "err_bad_jfm",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: JSTOR",
+			"kind": "cs1",
+			"key": "err_bad_jstor",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: LCCN",
+			"kind": "cs1",
+			"key": "err_bad_lccn",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: MR",
+			"kind": "cs1",
+			"key": "err_bad_mr",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: OCLC",
+			"kind": "cs1",
+			"key": "err_bad_oclc",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: OL",
+			"kind": "cs1",
+			"key": "err_bad_ol",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: OSTI",
+			"kind": "cs1",
+			"key": "err_bad_osti",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: PMC",
+			"kind": "cs1",
+			"key": "err_bad_pmc",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: PMC embargo",
+			"kind": "cs1",
+			"key": "err_embargo_missing_pmc",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: PMID",
+			"kind": "cs1",
+			"key": "err_bad_pmid",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: RFC",
+			"kind": "cs1",
+			"key": "err_bad_rfc",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: S2CID",
+			"kind": "cs1",
+			"key": "err_bad_s2cid",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: SBN",
+			"kind": "cs1",
+			"key": "err_bad_sbn",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: SSRN",
+			"kind": "cs1",
+			"key": "err_bad_ssrn",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: URL",
+			"kind": "cs1",
+			"key": "err_bad_url",
+			"helpAnchor": "url"
+		},
+		{
+			"name": "CS1 errors: URL–wikilink conflict",
+			"kind": "cs1",
+			"key": "err_wikilink_in_url",
+			"helpAnchor": "url"
+		},
+		{
+			"name": "CS1 errors: Vancouver style",
+			"kind": "cs1",
+			"key": "err_vancouver",
+			"helpAnchor": "names"
+		},
+		{
+			"name": "CS1 errors: Zbl",
+			"kind": "cs1",
+			"key": "err_bad_zbl",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: access-date without URL",
+			"kind": "cs1",
+			"key": "err_accessdate_missing_url",
+			"helpAnchor": "url"
+		},
+		{
+			"name": "CS1 errors: arXiv",
+			"kind": "cs1",
+			"key": "err_arxiv_missing",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: archive-url",
+			"kind": "cs1",
+			"key": "err_archive_date_missing_url",
+			"helpAnchor": "archive-link"
+		},
+		{
+			"name": "CS1 errors: bare URL",
+			"kind": "cs1",
+			"key": "err_bare_url_missing_title",
+			"helpAnchor": "url"
+		},
+		{
+			"name": "CS1 errors: bibcode",
+			"kind": "cs1",
+			"key": "err_bad_bibcode",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: bioRxiv",
+			"kind": "cs1",
+			"key": "err_bad_biorxiv",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: chapter ignored",
+			"kind": "cs1",
+			"key": "err_chapter_ignored",
+			"helpAnchor": "parameters"
+		},
+		{
+			"name": "CS1 errors: citeseerx",
+			"kind": "cs1",
+			"key": "err_bad_citeseerx",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: class",
+			"kind": "cs1",
+			"key": "err_class_ignored",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: contributor",
+			"kind": "cs1",
+			"key": "err_contributor_ignored",
+			"helpAnchor": "names"
+		},
+		{
+			"name": "CS1 errors: dates",
+			"kind": "cs1",
+			"key": "err_bad_date",
+			"helpAnchor": "dates"
+		},
+		{
+			"name": "CS1 errors: deprecated parameters",
+			"kind": "cs1",
+			"key": "err_deprecated_params",
+			"helpAnchor": "parameters"
+		},
+		{
+			"name": "CS1 errors: display-names",
+			"kind": "cs1",
+			"key": "err_disp_name",
+			"helpAnchor": "names"
+		},
+		{
+			"name": "CS1 errors: empty citation",
+			"kind": "cs1",
+			"key": "err_empty_citation",
+			"helpAnchor": "empty-citation"
+		},
+		{
+			"name": "CS1 errors: empty unknown parameters",
+			"kind": "cs1",
+			"key": "err_param_unknown_empty",
+			"helpAnchor": "parameters"
+		},
+		{
+			"name": "CS1 errors: explicit use of et al.",
+			"kind": "cs1",
+			"key": "err_etal",
+			"helpAnchor": "names"
+		},
+		{
+			"name": "CS1 errors: external links",
+			"kind": "cs1",
+			"key": "err_param_has_ext_link",
+			"helpAnchor": "url"
+		},
+		{
+			"name": "CS1 errors: extra text: edition",
+			"kind": "cs1",
+			"key": "err_extra_text_edition",
+			"helpAnchor": "extra-text"
+		},
+		{
+			"name": "CS1 errors: extra text: issue",
+			"kind": "cs1",
+			"key": "err_extra_text_issue",
+			"helpAnchor": "extra-text"
+		},
+		{
+			"name": "CS1 errors: extra text: pages",
+			"kind": "cs1",
+			"key": "err_extra_text_pages",
+			"helpAnchor": "extra-text"
+		},
+		{
+			"name": "CS1 errors: extra text: volume",
+			"kind": "cs1",
+			"key": "err_extra_text_volume",
+			"helpAnchor": "extra-text"
+		},
+		{
+			"name": "CS1 errors: format without URL",
+			"kind": "cs1",
+			"key": "err_format_missing_url",
+			"helpAnchor": "url"
+		},
+		{
+			"name": "CS1 errors: generic name",
+			"kind": "cs1",
+			"key": "err_generic_name",
+			"helpAnchor": "names"
+		},
+		{
+			"name": "CS1 errors: generic title",
+			"kind": "cs1",
+			"key": "err_generic_title",
+			"helpAnchor": "missing-title"
+		},
+		{
+			"name": "CS1 errors: invalid parameter value",
+			"kind": "cs1",
+			"key": "err_invalid_param_val",
+			"helpAnchor": "parameters"
+		},
+		{
+			"name": "CS1 errors: invisible characters",
+			"kind": "cs1",
+			"key": "err_invisible_char",
+			"helpAnchor": "formatting"
+		},
+		{
+			"name": "CS1 errors: markup",
+			"kind": "cs1",
+			"key": "err_apostrophe_markup",
+			"helpAnchor": "formatting"
+		},
+		{
+			"name": "CS1 errors: medRxiv",
+			"kind": "cs1",
+			"key": "err_bad_medrxiv",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: message-id",
+			"kind": "cs1",
+			"key": "err_bad_usenet_id",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: missing name",
+			"kind": "cs1",
+			"key": "err_first_missing_last",
+			"helpAnchor": "names"
+		},
+		{
+			"name": "CS1 errors: missing periodical",
+			"kind": "cs1",
+			"key": "err_missing_periodical",
+			"helpAnchor": "parameters"
+		},
+		{
+			"name": "CS1 errors: missing pipe",
+			"kind": "cs1",
+			"key": "err_missing_pipe",
+			"helpAnchor": "formatting"
+		},
+		{
+			"name": "CS1 errors: missing publisher",
+			"kind": "cs1",
+			"key": "err_missing_publisher",
+			"helpAnchor": "parameters"
+		},
+		{
+			"name": "CS1 errors: missing title",
+			"kind": "cs1",
+			"key": "err_citation_missing_title",
+			"helpAnchor": "missing-title"
+		},
+		{
+			"name": "CS1 errors: numeric name",
+			"kind": "cs1",
+			"key": "err_numeric_names",
+			"helpAnchor": "names"
+		},
+		{
+			"name": "CS1 errors: param-access",
+			"kind": "cs1",
+			"key": "err_param_access_requires_param",
+			"helpAnchor": "url"
+		},
+		{
+			"name": "CS1 errors: parameter link",
+			"kind": "cs1",
+			"key": "err_bad_paramlink",
+			"helpAnchor": "parameters"
+		},
+		{
+			"name": "CS1 errors: periodical ignored",
+			"kind": "cs1",
+			"key": "err_periodical_ignored",
+			"helpAnchor": "parameters"
+		},
+		{
+			"name": "CS1 errors: redundant parameter",
+			"kind": "cs1",
+			"key": "err_redundant_parameters",
+			"helpAnchor": "parameters"
+		},
+		{
+			"name": "CS1 errors: requires URL",
+			"kind": "cs1",
+			"key": "err_cite_web_url",
+			"helpAnchor": "url"
+		},
+		{
+			"name": "CS1 errors: script parameters",
+			"kind": "cs1",
+			"key": "err_script_parameter",
+			"helpAnchor": "translated-title"
+		},
+		{
+			"name": "CS1 errors: translated title",
+			"kind": "cs1",
+			"key": "err_trans_missing_title",
+			"helpAnchor": "translated-title"
+		},
+		{
+			"name": "CS1 errors: unrecognized parameter",
+			"kind": "cs1",
+			"key": "err_text_ignored",
+			"helpAnchor": "parameters"
+		},
+		{
+			"name": "CS1 errors: unsupported parameter",
+			"kind": "cs1",
+			"key": "err_parameter_ignored",
+			"helpAnchor": "parameters"
+		}
+	]
+}

@@ -1,0 +1,265 @@
+{
+	"wiki": "yo",
+	"source": {
+		"page": "Module:Citation/CS1/Configuration",
+		"revid": 514967,
+		"messages": [
+			"cite-tracking-category-cite-error"
+		]
+	},
+	"generated": "2026-12-18",
+	"categories": [
+		{
+			"name": "Pages with reference errors",
+			"kind": "cite",
+			"key": "cite-tracking-category-cite-error",
+			"helpAnchor": "reference-tags"
+		},
+		{
+			"name": "CS1 errors: ASIN",
+			"kind": "cs1",
+			"key": "bad_asin",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: DOI",
+			"kind": "cs1",
+			"key": "bad_doi",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: HDL",
+			"kind": "cs1",
+			"key": "bad_hdl",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: ISBN",
+			"kind": "cs1",
+			"key": "bad_isbn",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: ISMN",
+			"kind": "cs1",
+			"key": "bad_ismn",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: ISSN",
+			"kind": "cs1",
+			"key": "bad_issn",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: LCCN",
+			"kind": "cs1",
+			"key": "bad_lccn",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: OCLC",
+			"kind": "cs1",
+			"key": "bad_oclc",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: OL",
+			"kind": "cs1",
+			"key": "bad_ol",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: PMC",
+			"kind": "cs1",
+			"key": "bad_pmc",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: PMID",
+			"kind": "cs1",
+			"key": "bad_pmid",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: SSRN",
+			"kind": "cs1",
+			"key": "bad_ssrn",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: URL–wikilink conflict",
+			"kind": "cs1",
+			"key": "wikilink_in_url",
+			"helpAnchor": "url"
+		},
+		{
+			"name": "CS1 errors: Vancouver style",
+			"kind": "cs1",
+			"key": "vancouver",
+			"helpAnchor": "names"
+		},
+		{
+			"name": "CS1 errors: arXiv",
+			"kind": "cs1",
+			"key": "arxiv_missing",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: bibcode",
+			"kind": "cs1",
+			"key": "bad_bibcode",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: bioRxiv",
+			"kind": "cs1",
+			"key": "bad_biorxiv",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: chapter ignored",
+			"kind": "cs1",
+			"key": "chapter_ignored",
+			"helpAnchor": "parameters"
+		},
+		{
+			"name": "CS1 errors: citeseerx",
+			"kind": "cs1",
+			"key": "bad_citeseerx",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: contributor",
+			"kind": "cs1",
+			"key": "contributor_ignored",
+			"helpAnchor": "names"
+		},
+		{
+			"name": "CS1 errors: dates",
+			"kind": "cs1",
+			"key": "bad_date",
+			"helpAnchor": "dates"
+		},
+		{
+			"name": "CS1 errors: deprecated parameters",
+			"kind": "cs1",
+			"key": "deprecated_params",
+			"helpAnchor": "parameters"
+		},
+		{
+			"name": "CS1 errors: external links",
+			"kind": "cs1",
+			"key": "param_has_ext_link",
+			"helpAnchor": "url"
+		},
+		{
+			"name": "CS1 errors: invalid parameter value",
+			"kind": "cs1",
+			"key": "invalid_param_val",
+			"helpAnchor": "parameters"
+		},
+		{
+			"name": "CS1 errors: invisible characters",
+			"kind": "cs1",
+			"key": "invisible_char",
+			"helpAnchor": "formatting"
+		},
+		{
+			"name": "CS1 errors: message-id",
+			"kind": "cs1",
+			"key": "bad_message_id",
+			"helpAnchor": "identifiers"
+		},
+		{
+			"name": "CS1 errors: missing author or editor",
+			"kind": "cs1",
+			"key": "first_missing_last",
+			"helpAnchor": "names"
+		},
+		{
+			"name": "CS1 errors: param-access",
+			"kind": "cs1",
+			"key": "param_access_requires_param",
+			"helpAnchor": "url"
+		},
+		{
+			"name": "CS1 errors: parameter link",
+			"kind": "cs1",
+			"key": "bad_paramlink",
+			"helpAnchor": "parameters"
+		},
+		{
+			"name": "CS1 errors: translated title",
+			"kind": "cs1",
+			"key": "trans_missing_title",
+			"helpAnchor": "translated-title"
+		},
+		{
+			"name": "Pages using citations with accessdate and no URL",
+			"kind": "cs1",
+			"key": "accessdate_missing_url",
+			"helpAnchor": "url"
+		},
+		{
+			"name": "Pages using citations with format and no URL",
+			"kind": "cs1",
+			"key": "format_missing_url",
+			"helpAnchor": "url"
+		},
+		{
+			"name": "Pages using web citations with no URL",
+			"kind": "cs1",
+			"key": "cite_web_url",
+			"helpAnchor": "url"
+		},
+		{
+			"name": "Pages with URL errors",
+			"kind": "cs1",
+			"key": "bad_url",
+			"helpAnchor": "url"
+		},
+		{
+			"name": "Pages with archiveurl citation errors",
+			"kind": "cs1",
+			"key": "archive_missing_date",
+			"helpAnchor": "archive-link"
+		},
+		{
+			"name": "Pages with citations having bare URLs",
+			"kind": "cs1",
+			"key": "bare_url_missing_title",
+			"helpAnchor": "url"
+		},
+		{
+			"name": "Pages with citations having redundant parameters",
+			"kind": "cs1",
+			"key": "redundant_parameters",
+			"helpAnchor": "parameters"
+		},
+		{
+			"name": "Pages with citations lacking titles",
+			"kind": "cs1",
+			"key": "citation_missing_title",
+			"helpAnchor": "missing-title"
+		},
+		{
+			"name": "Pages with citations using unnamed parameters",
+			"kind": "cs1",
+			"key": "text_ignored",
+			"helpAnchor": "parameters"
+		},
+		{
+			"name": "Pages with citations using unsupported parameters",
+			"kind": "cs1",
+			"key": "parameter_ignored",
+			"helpAnchor": "parameters"
+		},
+		{
+			"name": "Pages with empty citations",
+			"kind": "cs1",
+			"key": "empty_citation",
+			"helpAnchor": "empty-citation"
+		}
+	]
+}
