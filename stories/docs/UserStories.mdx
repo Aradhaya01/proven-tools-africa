@@ -1,0 +1,36 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="User stories" />
+
+# User stories
+
+People in these stories are made up; the problems are real and were measured on the wikis.
+
+## Amina, translator on Hausa Wikipedia (Reference Rescue)
+
+Amina translated an English article with Content Translation. Later the page shows red "Cite error" text: some references came over as `<ref name="x"/>` with no text. Fixing it by hand means opening the English article, finding each reference and copying it.
+
+- **As** a translator, **I want** the missing reference text copied back from the source article **so that** the red errors go away without hunting through English wikitext.
+- **Acceptance:** one click in the source editor fills the box and the summary; I see what was fixed, what could not be found and which templates do not exist on Hausa Wikipedia; I can undo; nothing is saved until I publish.
+- Flow: *Flows / A · Reference Rescue*.
+
+## Chinedu, new editor (Citation Alert)
+
+Chinedu saved an edit with a date written as "12th Jan". The page now sits in a hidden error category. Nobody tells him; a bot might, days later, in English.
+
+- **As** a new editor, **I want** to be told right after saving that my edit broke a citation, in my language, with a link to how to fix it **so that** I can fix it while I still remember what I did.
+- **Acceptance:** shown only to me, only for errors my edit added (not old ones), with a help link per error; if the check fails I see nothing and am not blamed.
+- Flow: *Flows / C · Citation Alert*.
+
+## Musa, Hausa writer (Hooked Letters)
+
+Musa types on a phone keyboard without ɓ ɗ ƙ. He writes "alaka" for "alaƙa" and nothing warns him in the source editor.
+
+- **As** a Hausa writer, **I want** a list of words that may be missing a hooked letter, with one-click fixes one at a time, **so that** my article is spelled correctly without a blind "replace all".
+- **Acceptance:** whole words only; capital letters kept; URLs, file names, link targets, ref names and template parameters skipped; the list comes from one page that Edit Check also reads, checked by Hausa speakers.
+- Flow: *Flows / B · Hooked Letters*.
+
+## An admin on a small wiki (Install and fix-it notes)
+
+- **As** an admin, **I want** ready-to-paste pages, a test I can run on my own account first, and a one-line rollback **so that** I can say yes without being a JavaScript expert.
+- See *Guides*.

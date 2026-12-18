@@ -1,0 +1,154 @@
+/*
+ * A close copy of the Vector 2022 skin as Hausa Wikipedia shows it (layout, sizes, colours),
+ * using Codex design tokens. Only what the prototype screens need.
+ */
+.sim { font-family: sans-serif; font-size: 16px; color: var( --color-base, #202122 ); background: var( --background-color-base, #fff ); min-height: 100vh; }
+.sim a { color: var( --color-progressive, #36c ); text-decoration: none; }
+.sim a:hover { text-decoration: underline; }
+.sim a.new { color: var( --color-link-red, #d73333 ); }
+
+/* Header */
+.sim-header { display: flex; align-items: center; gap: 16px; padding: 8px 20px; max-width: 1596px; margin: 0 auto; flex-wrap: wrap; }
+.sim-menu { width: 32px; height: 32px; border: 0; background: transparent; font-size: 20px; cursor: pointer; color: var( --color-base, #202122 ); }
+.sim-logo { display: flex; align-items: center; gap: 8px; color: var( --color-base, #202122 ) !important; }
+.sim-logo-mark { width: 40px; height: 40px; border-radius: 50%; background: radial-gradient( circle at 35% 35%, #fff, #c8ccd1 ); border: 1px solid #a2a9b1; flex: none; }
+.sim-logo-text { display: flex; flex-direction: column; line-height: 1.1; }
+.sim-logo-name { font-family: 'Linux Libertine', Georgia, Times, serif; font-size: 20px; letter-spacing: 0.02em; }
+.sim-logo-sub { font-size: 11px; color: var( --color-subtle, #54595d ); }
+.sim-search { flex: 1 1 260px; max-width: 500px; display: flex; }
+.sim-search input { flex: 1; padding: 6px 8px; border: 1px solid var( --border-color-base, #a2a9b1 ); border-radius: 2px 0 0 2px; font-size: 14px; min-width: 0; }
+.sim-search button { padding: 6px 12px; border: 1px solid var( --border-color-base, #a2a9b1 ); border-left: 0; background: var( --background-color-interactive-subtle, #f8f9fa ); border-radius: 0 2px 2px 0; font-weight: bold; }
+.sim-user { margin-left: auto; display: flex; gap: 14px; font-size: 14px; }
+
+/* Page */
+.sim-page { max-width: 1596px; margin: 0 auto; padding: 0 20px 40px; }
+.sim-main { max-width: 960px; margin: 0 auto; }
+.sim-title { font-family: 'Linux Libertine', Georgia, Times, serif; font-size: 28.8px; font-weight: normal; line-height: 1.375; margin: 16px 0 0; padding-bottom: 4px; border-bottom: 1px solid var( --border-color-base, #a2a9b1 ); }
+.sim-tabs { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1px solid var( --border-color-subtle, #c8ccd1 ); margin-bottom: 8px; flex-wrap: wrap; gap: 4px; }
+.sim-tabs ul { display: flex; list-style: none; margin: 0; padding: 0; flex-wrap: wrap; }
+.sim-tabs li { margin: 0; }
+.sim-tabs li a, .sim-tabs summary { display: block; padding: 10px 8px 7px; font-size: 15px; border-bottom: 2px solid transparent; cursor: pointer; color: var( --color-progressive, #36c ); }
+.sim-tabs li.selected a { color: var( --color-base, #202122 ); border-bottom-color: var( --color-base, #202122 ); }
+.sim-tools { position: relative; }
+.sim-tools summary { list-style: none; }
+.sim-tools summary::-webkit-details-marker { display: none; }
+.sim-tools summary::after { content: ' ▾'; font-size: 11px; }
+.sim-tools-menu { position: absolute; right: 0; top: 100%; z-index: 5; background: #fff; border: 1px solid var( --border-color-base, #a2a9b1 ); box-shadow: 0 2px 6px rgba( 0, 0, 0, 0.2 ); padding: 8px 12px; min-width: 200px; }
+.sim-tools-menu h3 { font-size: 12px; color: var( --color-subtle, #54595d ); margin: 4px 0; font-weight: bold; }
+.sim-tools-menu ul { display: block; list-style: none; padding: 0; margin: 0 0 6px; }
+.sim-tools-menu li a { padding: 4px 0; border: 0; }
+.sim-tagline { font-size: 13px; color: var( --color-subtle, #54595d ); margin: 0 0 8px; }
+
+/* Article content (subset of MediaWiki parser output styles) */
+.sim-content { font-size: 16px; line-height: 1.6; }
+.sim-content h2 { font-family: 'Linux Libertine', Georgia, Times, serif; font-weight: normal; font-size: 21px; border-bottom: 1px solid var( --border-color-base, #a2a9b1 ); margin: 18px 0 8px; }
+.sim-content .infobox { float: right; clear: right; width: 22em; margin: 0 0 8px 12px; border: 1px solid #a2a9b1; background: #f8f9fa; font-size: 88%; border-collapse: collapse; }
+.sim-content .infobox th, .sim-content .infobox td { padding: 2px 6px; vertical-align: top; text-align: left; }
+.sim-content .reference { font-size: 80%; vertical-align: super; line-height: 1; }
+.sim-content ol.references { font-size: 90%; }
+.sim-content .error, .sim-content .cs1-visible-error, .sim-content .mw-ext-cite-error { color: var( --color-error, #d73333 ); }
+.sim-content .error { font-size: 100%; }
+.sim-content .mw-ext-cite-error { font-size: 90%; }
+.sim-content .catlinks, .sim-catlinks { border: 1px solid var( --border-color-base, #a2a9b1 ); background: var( --background-color-interactive-subtle, #f8f9fa ); padding: 6px 8px; margin-top: 16px; font-size: 14px; clear: both; }
+.sim-content table { border-collapse: collapse; }
+.sim-content .wf-img { display: inline-block; background: #eaecf0; border: 1px solid #c8ccd1; max-width: 100%; vertical-align: middle; }
+.sim-content .thumb, .sim-content figure { float: right; margin: 0 0 8px 12px; }
+.sim-content .navbox, .sim-content .mw-empty-elt, .sim-content style { display: none; }
+
+/* Edit page */
+.sim-edit-toolbar { display: flex; gap: 2px; padding: 4px; border: 1px solid var( --border-color-base, #a2a9b1 ); border-bottom: 0; background: var( --background-color-interactive-subtle, #f8f9fa ); font-size: 13px; }
+.sim-edit-toolbar span { padding: 2px 8px; color: var( --color-subtle, #54595d ); }
+.sim textarea#wpTextbox1 { width: 100%; box-sizing: border-box; min-height: 280px; font-family: monospace, monospace; font-size: 15px; line-height: 1.5; border: 1px solid var( --border-color-base, #a2a9b1 ); padding: 6px 8px; resize: vertical; }
+.sim-summary-label { display: block; margin: 10px 0 4px; }
+.sim input#wpSummary { width: 100%; box-sizing: border-box; padding: 6px 8px; border: 1px solid var( --border-color-base, #a2a9b1 ); border-radius: 2px; font-size: 14px; }
+.sim-checks { display: flex; gap: 16px; margin: 8px 0; flex-wrap: wrap; }
+.sim .editButtons { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+.sim-cancel { margin-left: 4px; }
+.sim-licence { font-size: 13px; color: var( --color-subtle, #54595d ); margin-top: 10px; }
+
+/* Diff (subset of MediaWiki's diff table) */
+.sim-diff { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 14px; margin: 8px 0 16px; }
+.sim-diff th { text-align: center; font-weight: bold; padding: 4px; }
+.sim-diff td { padding: 2px 6px; vertical-align: top; white-space: pre-wrap; word-wrap: break-word; font-family: monospace, monospace; }
+.sim-diff .ln { color: var( --color-subtle, #54595d ); font-family: sans-serif; font-weight: bold; }
+.sim-diff .del { background: #fef6e7; border-left: 4px solid #ffe49c; }
+.sim-diff .add { background: #eaf3ff; border-left: 4px solid #a3d3ff; }
+.sim-diff .ctx { background: #f8f9fa; color: #54595d; border-left: 4px solid #eaecf0; }
+.sim-diff del { background: #ffe49c; text-decoration: none; font-weight: bold; }
+.sim-diff ins { background: #a3d3ff; text-decoration: none; font-weight: bold; }
+.sim-preview-note { background: #eaf3ff; border: 1px solid #a3d3ff; padding: 6px 10px; margin: 8px 0; }
+
+/* Notifications (mw.notify) and post-edit message */
+.sim-notify { position: fixed; top: 64px; right: 16px; z-index: 10; max-width: 420px; display: flex; flex-direction: column; gap: 8px; }
+.sim-notify > * { box-shadow: 0 2px 8px rgba( 0, 0, 0, 0.25 ); background: #fff; }
+.sim-postedit { background: #d5fdf4; border: 1px solid #14866d; padding: 8px 12px; border-radius: 2px; }
+
+/* Browser console strip (D flows only) */
+.sim-console { margin-top: 24px; background: #1e1e1e; color: #ddd; font-family: monospace, monospace; font-size: 14px; padding: 8px 12px; border-radius: 4px; }
+.sim-console b { color: #fff; font-family: sans-serif; }
+.sim-console .err { color: #ff8080; }
+.sim-console .ok { color: #8fd18f; }
+
+/* Explanations around the prototype (not part of the real page) */
+.sim-guide { max-width: 960px; margin: 0 auto 12px; background: #fffbe6; border: 1px dashed #c8a200; padding: 10px 14px; font-size: 16px; line-height: 1.5; }
+.sim-guide b { display: block; margin-bottom: 2px; }
+.sim-guide ol { margin: 4px 0 0 18px; padding: 0; }
+.sim-guide .now { font-weight: bold; }
+
+/* Shared tool styles (same as on the wiki) */
+.ptaf-rr-actions { margin-top: 6px; display: flex; gap: 6px; }
+.ptaf-hl-list { padding-left: 20px; }
+.ptaf-hl-list li { margin: 6px 0; }
+.ptaf-hl-row strong { font-size: 1.15em; }
+
+@media ( max-width: 720px ) {
+	.sim-user { display: none; }
+	.sim-content .infobox { float: none; width: auto; margin: 0 0 8px; }
+}
+
+/* Visual editor (subset of VisualEditor's look) */
+.sim-ve-toolbar { position: sticky; top: 0; z-index: 4; display: flex; align-items: center; gap: 2px; background: #fff; border: 1px solid var( --border-color-base, #a2a9b1 ); border-left: 0; border-right: 0; padding: 4px; margin-bottom: 12px; flex-wrap: wrap; }
+.sim-ve-tool { padding: 6px 10px; color: var( --color-base, #202122 ); font-size: 14px; }
+#sim-ve-publish { margin-left: auto; }
+.sim-ve-body { display: grid; grid-template-columns: minmax( 0, 1fr ) auto; gap: 16px; }
+.sim-ec-gutter:not( :empty ) { width: 300px; }
+.sim-ve-body .ve-ce-surface { outline: none; min-height: 200px; }
+.sim-ve-body .ve-ce-surface:focus { box-shadow: inset 0 0 0 1px #c8ccd1; }
+::highlight( sim-editcheck ) { background-color: #fce9a1; text-decoration: underline 2px #ac6600; }
+.sim-ec-gutter { display: flex; flex-direction: column; gap: 12px; }
+.sim-ec-card { border: 1px solid #a2a9b1; border-left: 4px solid #ac6600; border-radius: 2px; background: #fff; padding: 10px 12px; font-size: 15px; position: sticky; top: 56px; }
+.sim-ec-head { font-weight: bold; margin-bottom: 4px; }
+.sim-ec-head::before { content: '⚠ '; color: #ac6600; }
+.sim-ec-msg { margin: 0 0 6px; font-size: 14px; color: var( --color-subtle, #54595d ); }
+.sim-ec-prompt { margin: 0 0 8px; font-weight: bold; font-size: 17px; }
+.sim-ec-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.sim-dialog-overlay { position: fixed; inset: 0; z-index: 20; background: rgba( 255, 255, 255, 0.6 ); display: flex; align-items: flex-start; justify-content: center; padding-top: 80px; }
+.sim-dialog { width: min( 560px, 92vw ); background: #fff; border: 1px solid #a2a9b1; box-shadow: 0 2px 8px rgba( 0, 0, 0, 0.25 ); }
+.sim-dialog-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px; border-bottom: 1px solid #c8ccd1; }
+.sim-dialog textarea { width: calc( 100% - 24px ); margin: 12px; box-sizing: border-box; border: 1px solid #a2a9b1; padding: 6px 8px; font-size: 14px; }
+.sim-dialog .sim-licence { margin: 0 12px 12px; }
+.sim-guide-btn { margin-left: 8px; }
+@media ( max-width: 900px ) {
+	.sim-ve-body { grid-template-columns: minmax( 0, 1fr ); }
+	.sim-ec-card { position: static; }
+}
+
+/* D · Fix-it note card (prototype only, not part of the wiki page) */
+.sim-note { border: 1px dashed #36c; background: #f6f9ff; padding: 12px 16px; margin: 8px 0 14px; font-size: 16px; line-height: 1.5; }
+.sim-note ul { margin: 6px 0 10px 18px; padding: 0; }
+.sim-note li { margin: 3px 0; }
+.sim-prefs { border: 1px solid #c8ccd1; padding: 12px 16px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+.sim-prefs legend { font-weight: bold; padding: 0 4px; }
+
+/* E · Wiki Health Check report */
+.hc { max-width: 1100px; margin: 0 auto; padding: 16px 24px 40px; }
+.hc-why { background: #f6f9ff; border-left: 4px solid #36c; padding: 8px 12px; }
+.hc-table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 15px; }
+.hc-table th, .hc-table td { border: 1px solid #c8ccd1; padding: 5px 8px; text-align: left; }
+.hc-table th { background: #eaecf0; }
+.hc-row-bad td { background: #fee7e6; }
+.hc-ok { color: #14866d; font-weight: bold; }
+.hc-bad { color: #d33; font-weight: bold; }
+.hc-unk { color: #ac6600; font-weight: bold; text-decoration: underline dotted; cursor: help; }
+.hc-draft { background: #fef6e7; border: 1px solid #ac6600; padding: 6px 10px; }
+.hc-problem { margin: 12px 0; }
