@@ -1,0 +1,31 @@
+{
+	"title": "[DEMO, not reviewed] Hausa spelling: hooked letter",
+	"message": "DEMO LIST: generated automatically and NOT yet reviewed by a Hausa speaker. Do not publish on a live wiki. In Hausa this word is normally written with a hooked letter (ɓ, ɗ or ƙ). Check that the suggestion fits this sentence before replacing; names and quotations may be spelled differently.",
+	"mode": "replace",
+	"query": {
+		"alaka": "alaƙa",
+		"bakar": "baƙar",
+		"dadewa": "daɗewa",
+		"gurbataccen": "gurɓataccen",
+		"hadari": "haɗari",
+		"hadi": "haɗi",
+		"hadu": "haɗu",
+		"haduwa": "haɗuwa",
+		"hulda": "hulɗa",
+		"kananan": "ƙananan",
+		"kauyen": "ƙauyen",
+		"kauyuka": "ƙauyuka",
+		"kida": "kiɗa",
+		"kidayar": "ƙidayar",
+		"kwararren": "ƙwararren",
+		"kwararrun": "ƙwararrun",
+		"mawaka": "mawaƙa",
+		"sauki": "sauƙi",
+		"wakar": "waƙar",
+		"wakokin": "waƙoƙin"
+	},
+	"config": {
+		"showAsCheck": true,
+		"ignoreQuotedContent": true
+	}
+}

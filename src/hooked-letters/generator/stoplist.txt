@@ -1,0 +1,42 @@
+# Plain forms that must NEVER be proposed as misspellings, one per line.
+# Lower case. Everything after '#' is a comment. A Hausa speaker's review
+# (decision=drop with note "both valid") should add words here.
+#
+# Status: written by non-speakers from the research notes
+# (docs/research/B-hausa-spelling.md) and general Hausa grammar references.
+# Every entry is a reason to be MORE careful, never less; adding a word only
+# removes a suggestion.
+
+# --- Both spellings are real, different Hausa words -------------------------
+dan      # also a personal name and an English word; ɗan "son of / small" (research: high false-positive risk)
+da       # "and / with"; ɗa = "son"
+kasa     # "fail, be unable" (ya kasa); ƙasa = "land, ground"
+bata     # listed by research as both forms valid (ɓata = "spoil / get lost")
+kara     # "cornstalk"; ƙara = "increase / complaint"
+kare     # "dog"; ƙare = "finish"
+ki       # "you (fem.)"; ƙi = "refuse"
+kaka     # "grandparent / harvest season"; ƙaƙa = "how"
+ka       # "you (masc.)"; very common pronoun, never correct it
+ko       # "or / even"; very common particle
+
+# --- Personal names and name prefixes ---------------------------------------
+# Official spellings of names often use plain letters (e.g. Dangote, Danjuma);
+# changing them would be wrong even where the Hausa word is hooked.
+dana     # English/other personal name "Dana"; ɗana = "my son"
+dangote  # surname, official spelling
+danjuma  # personal name, official spelling
+danladi  # personal name, official spelling commonly without hook
+
+# --- English (and other) words that can appear in Hausa articles ------------
+bad
+bake
+bank
+dad
+dame
+dare     # also Hausa "night" (no hooked form); English "dare"
+did
+die
+done
+kid
+kind
+king
