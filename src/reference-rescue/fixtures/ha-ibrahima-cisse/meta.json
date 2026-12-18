@@ -1,0 +1,29 @@
+{
+ "wiki": "ha",
+ "title": "Ibrahima Cissé",
+ "revid": 984145,
+ "timestamp": "2026-11-12T17:43:24Z",
+ "firstRevision": {
+  "revid": 152281,
+  "comment": "An ƙirƙira ta hanyar fassara shafin \"[[:en:Special:Redirect/revision/1080683390|Ibrahima Cissé]]\"",
+  "tags": [
+   "contenttranslation",
+   "contenttranslation-v2",
+   "T144167"
+  ]
+ },
+ "licence": "CC BY-SA 4.0, text from Wikipedia (see page history)",
+ "source": {
+  "lang": "en",
+  "revid": 1080683390,
+  "title": "Ibrahima Cissé"
+ },
+ "wikiErrorsAll": [
+  "Cite error: <ref> tags exist for a group named \"lower-alpha\", but no corresponding <references group=\"lower-alpha\"/> tag was found."
+ ],
+ "wikiReportedUndefined": [],
+ "expectedOrphans": [
+  "lower-alpha|UEL"
+ ],
+ "expectedNote": "Wiki reports a different error (group \"lower-alpha\" has no <references group=...>), which hides the undefined-name error. The orphan is real."
+}

@@ -1,0 +1,36 @@
+{
+ "wiki": "yo",
+ "title": "Immaculée Birhaheka",
+ "revid": 609439,
+ "timestamp": "2025-11-15T18:04:23Z",
+ "firstRevision": {
+  "revid": 609439,
+  "comment": "O ti ṣẹ̀dá àyọkà nípa ṣíṣe ògbufọ̀ ojú-ewé \"[[:en:Special:Redirect/revision/1248517867|Immaculée Birhaheka]]\"",
+  "tags": [
+   "contenttranslation",
+   "contenttranslation-v2",
+   "contenttranslation-high-unmodified-mt-text"
+  ]
+ },
+ "licence": "CC BY-SA 4.0, text from Wikipedia (see page history)",
+ "source": {
+  "lang": "en",
+  "revid": 1248517867,
+  "title": "Immaculée Birhaheka"
+ },
+ "wikiErrorsAll": [
+  "Cite error: Invalid <ref> tag; no text was provided for refs named \":0\".",
+  "Cite error: Invalid <ref> tag; no text was provided for refs named \":3\".",
+  "Cite error: Invalid <ref> tag; no text was provided for refs named \":1\"."
+ ],
+ "wikiReportedUndefined": [
+  ":0",
+  ":1",
+  ":3"
+ ],
+ "expectedOrphans": [
+  "|:0",
+  "|:1",
+  "|:3"
+ ]
+}

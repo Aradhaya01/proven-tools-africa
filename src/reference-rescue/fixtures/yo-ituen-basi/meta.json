@@ -1,0 +1,29 @@
+{
+ "wiki": "yo",
+ "title": "Ituen Basi",
+ "revid": 636231,
+ "timestamp": "2026-09-12T16:09:33Z",
+ "firstRevision": {
+  "revid": 636231,
+  "comment": "O ti ṣẹ̀dá àyọkà nípa ṣíṣe ògbufọ̀ ojú-ewé \"[[:en:Special:Redirect/revision/1345258780|Ituen Basi]]\"",
+  "tags": [
+   "contenttranslation",
+   "contenttranslation-v2"
+  ]
+ },
+ "licence": "CC BY-SA 4.0, text from Wikipedia (see page history)",
+ "source": {
+  "lang": "en",
+  "revid": 1345258780,
+  "title": "Ituen Basi"
+ },
+ "wikiErrorsAll": [
+  "Cite error: Invalid <ref> tag; no text was provided for refs named \"music\"."
+ ],
+ "wikiReportedUndefined": [
+  "music"
+ ],
+ "expectedOrphans": [
+  "|music"
+ ]
+}

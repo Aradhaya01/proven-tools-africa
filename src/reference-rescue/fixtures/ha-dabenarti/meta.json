@@ -1,0 +1,29 @@
+{
+ "wiki": "ha",
+ "title": "Dabenarti",
+ "revid": 217669,
+ "timestamp": "2023-02-24T01:42:56Z",
+ "firstRevision": {
+  "revid": 190826,
+  "comment": "An ƙirƙira ta hanyar fassara shafin \"[[:en:Special:Redirect/revision/947287934|Dabenarti]]\"",
+  "tags": [
+   "contenttranslation",
+   "contenttranslation-v2"
+  ]
+ },
+ "licence": "CC BY-SA 4.0, text from Wikipedia (see page history)",
+ "source": {
+  "lang": "en",
+  "revid": 947287934,
+  "title": "Dabenarti"
+ },
+ "wikiReportedUndefined": [
+  "Reisner1960"
+ ],
+ "wikiErrorsAll": [
+  "Cite error: Invalid <ref> tag; no text was provided for refs named \"Reisner1960\"."
+ ],
+ "expectedOrphans": [
+  "|Reisner1960"
+ ]
+}
