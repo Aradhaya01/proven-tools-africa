@@ -1,0 +1,958 @@
+{
+	"generated": "2026-12-18",
+	"tool": "scripts/health-check.js",
+	"wikis": [
+		{
+			"wiki": "ak",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 1,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 0
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 0
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "am",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 3,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 11
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 51
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "bm",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 0,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages avec des erreurs de script",
+					"pages": 16
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages avec des erreurs de référence",
+					"pages": 7
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "dag",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 2,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 1047
+				},
+				{
+					"key": "reference-errors",
+					"name": "Peejinima din kundivira bi viɛla",
+					"pages": 1306
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "ee",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 0,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 24
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 8
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "ff",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 0,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 153
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 2339
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "ha",
+			"site": {
+				"status": "broken",
+				"errors": [
+					{
+						"message": "Parse error: Unexpected: . on line 37 in MediaWiki:Common.js",
+						"page": "MediaWiki:Common.js",
+						"line": 37
+					}
+				]
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 3,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 2062
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 20874
+				}
+			],
+			"interfaceAdmins": 1,
+			"problems": [
+				{
+					"kind": "site",
+					"gadget": null,
+					"message": "Parse error: Unexpected: . on line 37 in MediaWiki:Common.js",
+					"page": "MediaWiki:Common.js",
+					"line": 37,
+					"lastEdit": {
+						"revid": 987931,
+						"timestamp": "2026-11-18T12:18:22Z"
+					}
+				}
+			]
+		},
+		{
+			"wiki": "ig",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 1,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 4797
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 314
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "kab",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 1,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages avec des erreurs de script",
+					"pages": 1492
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages avec des erreurs de référence",
+					"pages": 38
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "lg",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 2,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 321
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 515
+				}
+			],
+			"interfaceAdmins": 1,
+			"problems": []
+		},
+		{
+			"wiki": "ln",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 1,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages avec des erreurs de script",
+					"pages": 317
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages avec des erreurs de référence",
+					"pages": 51
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "ny",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 3,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 30
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 22
+				}
+			],
+			"interfaceAdmins": 2,
+			"problems": []
+		},
+		{
+			"wiki": "om",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 0,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 14
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 17
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "rw",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 0,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 30
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 138
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "sn",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 0,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 2
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 16
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "so",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "broken",
+				"checked": 115,
+				"broken": [
+					{
+						"gadget": "ImageAnnotator",
+						"message": "Parse error: Unexpected: - on line 1344 in MediaWiki:Gadget-ImageAnnotator.js",
+						"page": "MediaWiki:Gadget-ImageAnnotator.js",
+						"line": 1344
+					},
+					{
+						"gadget": "Navigation_popups",
+						"message": "Parse error: Unterminated string on line 3582 in MediaWiki:Gadget-popups.js",
+						"page": "MediaWiki:Gadget-popups.js",
+						"line": 3582
+					},
+					{
+						"gadget": "Twinkle",
+						"message": "Parse error: Unexpected \\ on line 45 in MediaWiki:Gadget-twinklewelcome.js",
+						"page": "MediaWiki:Gadget-twinklewelcome.js",
+						"line": 45
+					},
+					{
+						"gadget": "Twinkle",
+						"message": "Parse error: Unexpected: назначен on line 671 in MediaWiki:Gadget-twinklespeedy.js",
+						"page": "MediaWiki:Gadget-twinklespeedy.js",
+						"line": 671
+					},
+					{
+						"gadget": "Twinkle",
+						"message": "Parse error: Unexpected: - on line 816 in MediaWiki:Gadget-twinkletag.js",
+						"page": "MediaWiki:Gadget-twinkletag.js",
+						"line": 816
+					},
+					{
+						"gadget": "morebits",
+						"message": "Parse error: Unexpected: else on line 3861 in MediaWiki:Gadget-morebits.js",
+						"page": "MediaWiki:Gadget-morebits.js",
+						"line": 3861
+					},
+					{
+						"gadget": "ProveIt-classic",
+						"message": "Parse error: Unexpected: \"Bogagga\" on line 131 in MediaWiki:Gadget-ProveIt-classic.js",
+						"page": "MediaWiki:Gadget-ProveIt-classic.js",
+						"line": 131
+					},
+					{
+						"gadget": "libSettings",
+						"message": "Parse error: Unexpected: : on line 2 in MediaWiki:Gadget-libSettings.js",
+						"page": "MediaWiki:Gadget-libSettings.js",
+						"line": 2
+					},
+					{
+						"gadget": "MenuTabsToggle",
+						"message": "Parse error: Unterminated string on line 50 in MediaWiki:Gadget-MenuTabsToggle.js",
+						"page": "MediaWiki:Gadget-MenuTabsToggle.js",
+						"line": 50
+					},
+					{
+						"gadget": "XFDcloser-core",
+						"message": "Parse error: Unexpected: } on line 21 in MediaWiki:Gadget-XFDcloser-core.js",
+						"page": "MediaWiki:Gadget-XFDcloser-core.js",
+						"line": 21
+					},
+					{
+						"gadget": "XFDcloser-core-beta",
+						"message": "Parse error: Unexpected: } on line 21 in MediaWiki:Gadget-XFDcloser-core-beta.js",
+						"page": "MediaWiki:Gadget-XFDcloser-core-beta.js",
+						"line": 21
+					},
+					{
+						"gadget": "Calculator",
+						"message": "Parse error: Unexpected ] on line 1582 in MediaWiki:Gadget-calculator.js",
+						"page": "MediaWiki:Gadget-calculator.js",
+						"line": 1582
+					}
+				]
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Bogag leh khaladaad script",
+					"pages": 163
+				},
+				{
+					"key": "reference-errors",
+					"name": "Bogagga leh khaladaad tixraac",
+					"pages": 400
+				}
+			],
+			"interfaceAdmins": 1,
+			"problems": [
+				{
+					"kind": "gadget",
+					"gadget": "ImageAnnotator",
+					"message": "Parse error: Unexpected: - on line 1344 in MediaWiki:Gadget-ImageAnnotator.js",
+					"page": "MediaWiki:Gadget-ImageAnnotator.js",
+					"line": 1344,
+					"lastEdit": {
+						"revid": 310900,
+						"timestamp": "2026-10-25T12:25:30Z"
+					}
+				},
+				{
+					"kind": "gadget",
+					"gadget": "Navigation_popups",
+					"message": "Parse error: Unterminated string on line 3582 in MediaWiki:Gadget-popups.js",
+					"page": "MediaWiki:Gadget-popups.js",
+					"line": 3582,
+					"lastEdit": {
+						"revid": 310904,
+						"timestamp": "2026-10-25T12:36:27Z"
+					}
+				},
+				{
+					"kind": "gadget",
+					"gadget": "Twinkle",
+					"message": "Parse error: Unexpected \\ on line 45 in MediaWiki:Gadget-twinklewelcome.js",
+					"page": "MediaWiki:Gadget-twinklewelcome.js",
+					"line": 45,
+					"lastEdit": {
+						"revid": 310863,
+						"timestamp": "2026-10-25T11:13:00Z"
+					}
+				},
+				{
+					"kind": "gadget",
+					"gadget": "Twinkle",
+					"message": "Parse error: Unexpected: назначен on line 671 in MediaWiki:Gadget-twinklespeedy.js",
+					"page": "MediaWiki:Gadget-twinklespeedy.js",
+					"line": 671,
+					"lastEdit": {
+						"revid": 310865,
+						"timestamp": "2026-10-25T11:18:25Z"
+					}
+				},
+				{
+					"kind": "gadget",
+					"gadget": "Twinkle",
+					"message": "Parse error: Unexpected: - on line 816 in MediaWiki:Gadget-twinkletag.js",
+					"page": "MediaWiki:Gadget-twinkletag.js",
+					"line": 816,
+					"lastEdit": {
+						"revid": 310870,
+						"timestamp": "2026-10-25T11:30:52Z"
+					}
+				},
+				{
+					"kind": "gadget",
+					"gadget": "morebits",
+					"message": "Parse error: Unexpected: else on line 3861 in MediaWiki:Gadget-morebits.js",
+					"page": "MediaWiki:Gadget-morebits.js",
+					"line": 3861,
+					"lastEdit": {
+						"revid": 311231,
+						"timestamp": "2026-10-28T17:48:08Z"
+					}
+				},
+				{
+					"kind": "gadget",
+					"gadget": "ProveIt-classic",
+					"message": "Parse error: Unexpected: \"Bogagga\" on line 131 in MediaWiki:Gadget-ProveIt-classic.js",
+					"page": "MediaWiki:Gadget-ProveIt-classic.js",
+					"line": 131,
+					"lastEdit": {
+						"revid": 311641,
+						"timestamp": "2026-11-02T19:47:50Z"
+					}
+				},
+				{
+					"kind": "gadget",
+					"gadget": "libSettings",
+					"message": "Parse error: Unexpected: : on line 2 in MediaWiki:Gadget-libSettings.js",
+					"page": "MediaWiki:Gadget-libSettings.js",
+					"line": 2,
+					"lastEdit": {
+						"revid": 311112,
+						"timestamp": "2026-10-25T16:51:05Z"
+					}
+				},
+				{
+					"kind": "gadget",
+					"gadget": "MenuTabsToggle",
+					"message": "Parse error: Unterminated string on line 50 in MediaWiki:Gadget-MenuTabsToggle.js",
+					"page": "MediaWiki:Gadget-MenuTabsToggle.js",
+					"line": 50,
+					"lastEdit": {
+						"revid": 311047,
+						"timestamp": "2026-10-25T15:42:40Z"
+					}
+				},
+				{
+					"kind": "gadget",
+					"gadget": "XFDcloser-core",
+					"message": "Parse error: Unexpected: } on line 21 in MediaWiki:Gadget-XFDcloser-core.js",
+					"page": "MediaWiki:Gadget-XFDcloser-core.js",
+					"line": 21,
+					"lastEdit": {
+						"revid": 310942,
+						"timestamp": "2026-10-25T13:34:19Z"
+					}
+				},
+				{
+					"kind": "gadget",
+					"gadget": "XFDcloser-core-beta",
+					"message": "Parse error: Unexpected: } on line 21 in MediaWiki:Gadget-XFDcloser-core-beta.js",
+					"page": "MediaWiki:Gadget-XFDcloser-core-beta.js",
+					"line": 21,
+					"lastEdit": {
+						"revid": 310945,
+						"timestamp": "2026-10-25T13:43:02Z"
+					}
+				},
+				{
+					"kind": "gadget",
+					"gadget": "Calculator",
+					"message": "Parse error: Unexpected ] on line 1582 in MediaWiki:Gadget-calculator.js",
+					"page": "MediaWiki:Gadget-calculator.js",
+					"line": 1582,
+					"lastEdit": {
+						"revid": 310965,
+						"timestamp": "2026-10-25T14:07:41Z"
+					}
+				}
+			]
+		},
+		{
+			"wiki": "ss",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 1,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 23
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 60
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "st",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 1,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 36
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 124
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "sw",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 2,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Kurasa zenye makosa ya hati",
+					"pages": 1162
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 553
+				}
+			],
+			"interfaceAdmins": 2,
+			"problems": []
+		},
+		{
+			"wiki": "ti",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 4,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 72
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 17
+				}
+			],
+			"interfaceAdmins": 1,
+			"problems": []
+		},
+		{
+			"wiki": "tn",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 1,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 57
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 212
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "ts",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 7,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 2
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 52
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "tw",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 0,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 37
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 42
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "ve",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 1,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 4
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 26
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "wo",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 14,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages avec des erreurs de script",
+					"pages": 11
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages avec des erreurs de référence",
+					"pages": 11
+				}
+			],
+			"interfaceAdmins": 1,
+			"problems": []
+		},
+		{
+			"wiki": "xh",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 1,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 196
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 196
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "yo",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 16,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 1519
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 1763
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		},
+		{
+			"wiki": "zu",
+			"site": {
+				"status": "ok",
+				"errors": []
+			},
+			"gadgets": {
+				"status": "ok",
+				"checked": 1,
+				"broken": []
+			},
+			"categories": [
+				{
+					"key": "script-errors",
+					"name": "Pages with script errors",
+					"pages": 85
+				},
+				{
+					"key": "reference-errors",
+					"name": "Pages with reference errors",
+					"pages": 260
+				}
+			],
+			"interfaceAdmins": 0,
+			"problems": []
+		}
+	]
+}
