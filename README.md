@@ -54,7 +54,7 @@ All tasks carry the hackathon tag [#Wiki-Mentor-Africa](https://phabricator.wiki
 ### 1. Install the tools
 
 - **Git**
-- **Node.js 20.9 or newer** (tested on 24)
+- **Node.js 22 or newer** (tested on 22 and 24; the test command needs Node 21+ to expand its file patterns)
 - **pnpm 10** (the repository pins 10.24.0). If you don't have it: `npm install -g pnpm@10`
 - **Python 3** (the word-list generator and its tests)
 

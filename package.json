@@ -5,7 +5,7 @@
   "description": "Reference Rescue, Hooked Letters, Citation Alert and fix-it notes for Hausa, Igbo and Yoruba Wikipedia.",
   "license": "MIT",
   "engines": {
-    "node": ">=20.9.0"
+    "node": ">=22"
   },
   "scripts": {
     "test": "node --test \"src/**/*.test.js\" \"scripts/**/*.test.js\" && python3 -m unittest discover -s src/hooked-letters/generator -p 'test_*.py'",
