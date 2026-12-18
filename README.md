@@ -35,12 +35,47 @@ The same works with `citealert.js` and `hookedletters.js`. Step-by-step: [`docs/
 
 ## Phabricator
 
-- Hackathon tag: [#Wiki-Mentor-Africa](https://phabricator.wikimedia.org/tag/wiki-mentor-africa/)
-- Project board and tasks: planned in [`docs/phabricator/BOARD-PLAN.md`](docs/phabricator/BOARD-PLAN.md): one epic, one task per part (A–E) and six follow-ups. The task links (T-numbers) will be added here once they are filed.
+All tasks carry the hackathon tag [#Wiki-Mentor-Africa](https://phabricator.wikimedia.org/tag/wiki-mentor-africa/).
 
-## Quick start
+- Epic: [T449739](https://phabricator.wikimedia.org/T449739)
+- Parts: A Reference Rescue [T449740](https://phabricator.wikimedia.org/T449740) · B Hooked Letters [T449741](https://phabricator.wikimedia.org/T449741) · C Citation Alert [T449742](https://phabricator.wikimedia.org/T449742) · D Fix-it notes [T449743](https://phabricator.wikimedia.org/T449743) · E Wiki Health Check [T449744](https://phabricator.wikimedia.org/T449744)
+- Follow-ups: gadget install by an interface admin [T449745](https://phabricator.wikimedia.org/T449745) · mobile detection [T449746](https://phabricator.wikimedia.org/T449746) · notes-list warning [T449747](https://phabricator.wikimedia.org/T449747) · word list review by Hausa speakers [T449748](https://phabricator.wikimedia.org/T449748) · Hausa help page [T449749](https://phabricator.wikimedia.org/T449749) · Citation Alert after-save check [T449750](https://phabricator.wikimedia.org/T449750)
+- Project board: requested in [T449751](https://phabricator.wikimedia.org/T449751) (Wikimedia Project-Admins create new projects).
 
-Needs Node 20+ (tested on 24), pnpm 10 and Python 3.
+## Set up the repository
+
+### 1. Install the tools
+
+- **Git**
+- **Node.js 20.9 or newer** (tested on 24)
+- **pnpm 10** (the repository pins 10.24.0). If you don't have it: `npm install -g pnpm@10`
+- **Python 3** (the word-list generator and its tests)
+
+Check them:
+
+```bash
+node -v && pnpm -v && python3 --version
+```
+
+### 2. Get the code
+
+```bash
+git clone https://github.com/Vanessa082/proven-tools-africa.git
+```
+
+```bash
+cd proven-tools-africa
+```
+
+Until the feature branches are merged, `main` holds only the project base. The full code is on the last branch of the stack:
+
+```bash
+git checkout docs/readme-and-site
+```
+
+The branches are stacked in this order: `feature/reference-rescue` → `feature/hooked-letters` → `feature/citation-alert` → `feature/wiki-build` → `feature/health-check` → `feature/storybook` → `docs/readme-and-site`. Each has a Phabricator task that is closed when it merges into `main`.
+
+### 3. Install and check
 
 ```bash
 pnpm install
@@ -54,7 +89,21 @@ pnpm check
 pnpm storybook
 ```
 
-`pnpm check` runs the tests, lint, the wiki build, the ES2019 check and the JSON validation. `pnpm storybook` opens the clickable prototype at http://localhost:6007; it runs the real gadget files against stand-ins for the wiki.
+`pnpm check` runs the tests, lint, the wiki build, the ES2019 check and the JSON validation. On a fresh clone (18 Dec 2026) it passes: 137 JavaScript tests and 20 Python tests, lint with 0 errors (15 known warnings, not yet fixed), "ES2019 OK: 18 files", and both Edit Check JSON pages valid. If it fails, stop and fix that first.
+
+`pnpm storybook` opens the clickable prototype at http://localhost:6007; it runs the real gadget files against stand-ins for the wiki.
+
+### 4. Other commands
+
+| Command | What it does |
+| --- | --- |
+| `pnpm test` | Tests only |
+| `pnpm lint` | ESLint (Wikimedia rules) |
+| `pnpm build-wiki` | Writes the pages to paste on a wiki into `wiki/` |
+| `pnpm health-check` | Read-only check of 28 Wikipedias; needs internet; writes `health/REPORT.md` |
+| `pnpm build-storybook` | Static prototype in `storybook-static/` |
+
+To run a tool on a real wiki, see [Try it on your own account](#try-it-on-your-own-account) above.
 
 ## Layout
 

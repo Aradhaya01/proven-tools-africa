@@ -1,6 +1,40 @@
 # Phabricator board plan: Proven tools for African Wikipedias
 
-**Status: plan only. Nothing is posted yet.** Each item below is created on phabricator.wikimedia.org from the account Essa237 only after the owner says yes.
+**Status: posted on 18 Dec 2026** from the account Essa237, after the owner said yes. The project itself does not exist yet: it is requested in T449751.
+
+| Key | Task |
+|---|---|
+| R (project request) | https://phabricator.wikimedia.org/T449751 |
+| EPIC | https://phabricator.wikimedia.org/T449739 |
+| A Reference Rescue | https://phabricator.wikimedia.org/T449740 |
+| B Hooked Letters | https://phabricator.wikimedia.org/T449741 |
+| C Citation Alert | https://phabricator.wikimedia.org/T449742 |
+| D Fix-it notes | https://phabricator.wikimedia.org/T449743 |
+| E Wiki Health Check | https://phabricator.wikimedia.org/T449744 |
+| F1 Mobile detection | https://phabricator.wikimedia.org/T449746 |
+| F2 Notes-list warning | https://phabricator.wikimedia.org/T449747 |
+| F3 Word list review | https://phabricator.wikimedia.org/T449748 |
+| F4 Hausa help page | https://phabricator.wikimedia.org/T449749 |
+| F5 After-save alert live | https://phabricator.wikimedia.org/T449750 |
+| F6 Gadget install | https://phabricator.wikimedia.org/T449745 |
+
+All 13 in one list: https://phabricator.wikimedia.org/maniphest/?ids=449739,449740,449741,449742,449743,449744,449745,449746,449747,449748,449749,449750,449751
+
+**Merge subtasks** (filed by the repository session, one per branch, each resolved when its branch merges into main; see the GitHub repository for the branches):
+
+| Branch | Task | Parent |
+|---|---|---|
+| feature/reference-rescue | https://phabricator.wikimedia.org/T449752 | T449740 |
+| feature/hooked-letters | https://phabricator.wikimedia.org/T449753 | T449741 |
+| feature/citation-alert | https://phabricator.wikimedia.org/T449754 | T449742 |
+| feature/wiki-build | https://phabricator.wikimedia.org/T449756 | T449739 |
+| feature/health-check | https://phabricator.wikimedia.org/T449757 | T449744 |
+| feature/storybook | https://phabricator.wikimedia.org/T449758 | T449739 |
+| docs/readme-and-site | https://phabricator.wikimedia.org/T449759 | T449739 |
+
+The "Branch:" lines in T449740, T449741, T449742 and T449744 still name the planned branch names, not these.
+
+Still to do: when Project-Admins create the project, add its tag to every task and place the cards in the columns below. The text below is the plan as posted.
 
 Checked on 18 Dec 2026 (read-only, logged in as Essa237).
 
